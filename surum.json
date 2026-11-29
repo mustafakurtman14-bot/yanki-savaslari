@@ -1,13 +1,13 @@
 {
- "surum": 127,
- "ad": "Beta 1, sürüm 127",
- "notlar": "Duvarlara yaklaşınca gelen uğultu artık kapalı geliyor. İstersen Ayarlar'daki Duvar uğultusu satırından açabilirsin.",
+ "surum": 128,
+ "ad": "Beta 1, sürüm 128",
+ "notlar": "Yeri söylenmeyen, sesinden bulman gereken hedeflerde de artık hızlı menüdeki yol rehberi (B) seni gideceğin yöne çevirir ve uzaklığı söyler.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "6822691c8a343426ba8eee7cd06e80f9",
-   "boyut": 36629504
+   "md5": "64dba57ae3e31be367e16f95fe8e49e3",
+   "boyut": 36630016
   },
   {
    "dosya": "telsiz.dat",
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s127/YankiSavaslari.apk",
-  "md5": "a80bbd44b11449cf521103e79289d5fd",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s128/YankiSavaslari.apk",
+  "md5": "8c64dee90e1807203de85b12352767e7",
   "boyut": 110228067
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
