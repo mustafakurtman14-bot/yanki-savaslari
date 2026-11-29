@@ -1,13 +1,13 @@
 {
- "surum": 129,
- "ad": "Beta 1, sürüm 129",
- "notlar": "Hikâyede sana soru sorulduğunda seçenekleri oklarla gezip Enter ile seçiyorsun. Telefonda sağ tarafta sola ya da sağa fırlatmak aynı kaldı.",
+ "surum": 130,
+ "ad": "Beta 1, sürüm 130",
+ "notlar": "Takip ve kovalama görevlerinde hızlı menüdeki yol rehberi (B) artık seni takip ettiğin kişiye döndürür ve uzaklığını söyler.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "db039d83c49d2c2cc834b6acaa356099",
-   "boyut": 36632576
+   "md5": "0a1624840af37d7a8891846f44f1cbe0",
+   "boyut": 36636160
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s129/YankiSavaslari.apk",
-  "md5": "f6678c89a67ba18853c958ac205e7eb1",
-  "boyut": 110232163
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s130/YankiSavaslari.apk",
+  "md5": "57aa7e582d6f3127e8e1033724d0e632",
+  "boyut": 110236259
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
