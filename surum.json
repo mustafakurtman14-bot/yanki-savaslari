@@ -1,13 +1,13 @@
 {
- "surum": 128,
- "ad": "Beta 1, sürüm 128",
- "notlar": "Yeri söylenmeyen, sesinden bulman gereken hedeflerde de artık hızlı menüdeki yol rehberi (B) seni gideceğin yöne çevirir ve uzaklığı söyler.",
+ "surum": 129,
+ "ad": "Beta 1, sürüm 129",
+ "notlar": "Hikâyede sana soru sorulduğunda seçenekleri oklarla gezip Enter ile seçiyorsun. Telefonda sağ tarafta sola ya da sağa fırlatmak aynı kaldı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "64dba57ae3e31be367e16f95fe8e49e3",
-   "boyut": 36630016
+   "md5": "db039d83c49d2c2cc834b6acaa356099",
+   "boyut": 36632576
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s128/YankiSavaslari.apk",
-  "md5": "8c64dee90e1807203de85b12352767e7",
-  "boyut": 110228067
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s129/YankiSavaslari.apk",
+  "md5": "f6678c89a67ba18853c958ac205e7eb1",
+  "boyut": 110232163
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
