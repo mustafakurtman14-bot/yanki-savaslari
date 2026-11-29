@@ -1,13 +1,13 @@
 {
- "surum": 125,
- "ad": "Beta 1, sürüm 125",
- "notlar": "Çevrimiçi modda artık Botlarla maç bölümündeki modlar da var: odayı açan modu seçer, boş yerleri botlar doldurur. Bu güncelleme şimdilik bilgisayar ve tarayıcı için; telefon güncellemesi birkaç gün içinde gelecek.",
+ "surum": 126,
+ "ad": "Beta 1, sürüm 126",
+ "notlar": "Sesteki çatallanma ve cızırtı düzeltildi: dönerken ve kalabalık çatışmalarda ses artık bozulmuyor. Bu güncelleme şimdilik bilgisayar ve tarayıcı için; telefon güncellemesi birkaç gün içinde gelecek.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "cd896742d6be212b6a662d80d12aa12f",
-   "boyut": 35819520
+   "md5": "c9d3a676d117cb1ac0d6f0819adafffd",
+   "boyut": 35824640
   },
   {
    "dosya": "telsiz.dat",
