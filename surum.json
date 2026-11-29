@@ -1,13 +1,13 @@
 {
- "surum": 126,
- "ad": "Beta 1, sürüm 126",
- "notlar": "Sesteki çatallanma ve cızırtı düzeltildi: dönerken ve kalabalık çatışmalarda ses artık bozulmuyor. Çevrimiçi modda artık Botlarla maç bölümündeki modlar da var: odayı açan modu seçer, boş yerleri botlar doldurur.",
+ "surum": 127,
+ "ad": "Beta 1, sürüm 127",
+ "notlar": "Duvarlara yaklaşınca gelen uğultu artık kapalı geliyor. İstersen Ayarlar'daki Duvar uğultusu satırından açabilirsin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "c9d3a676d117cb1ac0d6f0819adafffd",
-   "boyut": 35824640
+   "md5": "6822691c8a343426ba8eee7cd06e80f9",
+   "boyut": 36629504
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s126/YankiSavaslari.apk",
-  "md5": "360a25b4170003675de3fbc38ffc39ca",
-  "boyut": 109195875
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s127/YankiSavaslari.apk",
+  "md5": "a80bbd44b11449cf521103e79289d5fd",
+  "boyut": 110228067
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
