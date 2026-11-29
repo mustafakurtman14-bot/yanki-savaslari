@@ -1,7 +1,7 @@
 {
  "surum": 126,
  "ad": "Beta 1, sürüm 126",
- "notlar": "Sesteki çatallanma ve cızırtı düzeltildi: dönerken ve kalabalık çatışmalarda ses artık bozulmuyor. Bu güncelleme şimdilik bilgisayar ve tarayıcı için; telefon güncellemesi birkaç gün içinde gelecek.",
+ "notlar": "Sesteki çatallanma ve cızırtı düzeltildi: dönerken ve kalabalık çatışmalarda ses artık bozulmuyor. Çevrimiçi modda artık Botlarla maç bölümündeki modlar da var: odayı açan modu seçer, boş yerleri botlar doldurur.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s124/YankiSavaslari.apk",
-  "md5": "",
-  "boyut": 110088803
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s126/YankiSavaslari.apk",
+  "md5": "360a25b4170003675de3fbc38ffc39ca",
+  "boyut": 109195875
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
