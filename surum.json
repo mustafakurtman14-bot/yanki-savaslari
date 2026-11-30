@@ -1,13 +1,13 @@
 {
- "surum": 137,
- "ad": "Beta 1, sürüm 137",
- "notlar": "Hikâyede sol tarafa çift dokununca seni gideceğin yöne döndürür ve uzaklığı söyler. Çevrimiçinde açık odalar oda sahibinin adıyla listelenir.",
+ "surum": 138,
+ "ad": "Beta 1, sürüm 138",
+ "notlar": "Eğitim kampı telefon için yenilendi: dönmeyi, nişan almayı, ileri ve yana yürümeyi dokunarak deneyerek öğrenirsin. Hikâyede sol tarafa çift dokununca gideceğin yöne döndürür.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "56fb3233b00bbf34414f5d8946207207",
-   "boyut": 35877888
+   "md5": "c029986a0250b744b151121315d16777",
+   "boyut": 35892736
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s137/YankiSavaslari.apk",
-  "md5": "2b0d180e4d392b89c171ae978381a8a5",
-  "boyut": 109257315
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s138/YankiSavaslari.apk",
+  "md5": "a2cd653e96164ebb2cc6be498a9bca63",
+  "boyut": 109273699
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
