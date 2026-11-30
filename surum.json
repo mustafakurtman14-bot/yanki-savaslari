@@ -1,13 +1,13 @@
 {
- "surum": 133,
- "ad": "Beta 1, sürüm 133",
- "notlar": "Çevrimiçinde donmalar giderildi: internet yavaşlayınca oyun artık beklemiyor, yavaş bağlantılı bir oyuncu da odadaki herkesi dondurmuyor. Sesli konuşmanın gecikmesi azaldı. Lobide mikrofonu aç, odadaki herkes seni duyar; maçta yalnızca takımın duyar.",
+ "surum": 134,
+ "ad": "Beta 1, sürüm 134",
+ "notlar": "Sesli konuşmada söylenenin karşı tarafta iki kez duyulması düzeltildi. Çevrimiçinde donmalar da giderildi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "94c4cc815ede8751290c2cc2120376c5",
-   "boyut": 35866624
+   "md5": "03b37b43916d1f03f7f3086bdca51b35",
+   "boyut": 35867648
   },
   {
    "dosya": "telsiz.dat",
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s133/YankiSavaslari.apk",
-  "md5": "312530899673f65c62712b208ba357dc",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s134/YankiSavaslari.apk",
+  "md5": "752db9c7dc465440adcc3486250d6e63",
   "boyut": 109245027
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
