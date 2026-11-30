@@ -1,13 +1,13 @@
 {
- "surum": 130,
- "ad": "Beta 1, sürüm 130",
- "notlar": "Takip ve kovalama görevlerinde hızlı menüdeki yol rehberi (B) artık seni takip ettiğin kişiye döndürür ve uzaklığını söyler.",
+ "surum": 132,
+ "ad": "Beta 1, sürüm 132",
+ "notlar": "Çevrimiçi maçta sesli konuşma: lobide mikrofonu aç, odadaki herkes seni duyar; maç başlayınca yalnızca takım arkadaşların duyar. Telefonda maç sırasında hızlı menüdeki Mikrofon ile aç. Hikâyede özel bölümlerin açıklaması artık telsiz konuşması bitince okunuyor; ne yapacağını ve hangi tuşa basacağını daha net duyacaksın.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "0a1624840af37d7a8891846f44f1cbe0",
-   "boyut": 36636160
+   "md5": "5e8762305f7df196357d3c0d463609a4",
+   "boyut": 35861504
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s130/YankiSavaslari.apk",
-  "md5": "57aa7e582d6f3127e8e1033724d0e632",
-  "boyut": 110236259
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s132/YankiSavaslari.apk",
+  "md5": "2b334428be42bf6fbaa175f027f52260",
+  "boyut": 109236835
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
