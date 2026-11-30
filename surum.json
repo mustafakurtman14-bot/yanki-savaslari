@@ -1,12 +1,12 @@
 {
- "surum": 136,
- "ad": "Beta 1, sürüm 136",
- "notlar": "Yenilikler bölümü artık yalnızca son sürümü okuyor. Çevrimiçinde oda kodu kalktı: Odaya katıl deyince açık odalar oda sahibinin adıyla listelenir; oyunculara Kartal, Bozkurt gibi kod adları verilir.",
+ "surum": 137,
+ "ad": "Beta 1, sürüm 137",
+ "notlar": "Hikâyede sol tarafa çift dokununca seni gideceğin yöne döndürür ve uzaklığı söyler. Çevrimiçinde açık odalar oda sahibinin adıyla listelenir.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "fe962898b8e56d3ac29074097a0a6646",
+   "md5": "56fb3233b00bbf34414f5d8946207207",
    "boyut": 35877888
   },
   {
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s136/YankiSavaslari.apk",
-  "md5": "98df975dba04fbfef0ba3da21ac31c9d",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s137/YankiSavaslari.apk",
+  "md5": "2b0d180e4d392b89c171ae978381a8a5",
   "boyut": 109257315
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
