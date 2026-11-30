@@ -1,13 +1,13 @@
 {
- "surum": 139,
- "ad": "Beta 1, sürüm 139",
- "notlar": "Yeni otomatik yardımlar: şarjör kendiliğinden dolar, mermi bitince silah değişir, en yakın düşmana kilitlenirsin, eşyalar yanına varınca alınır. Ayarlar'dan kapatılabilir.",
+ "surum": 140,
+ "ad": "Beta 1, sürüm 140",
+ "notlar": "Hedef seçmek için sağ tarafta aşağı kaydır; sol taraftaki üç dokunuş kalktı. Sol çift dokunuş artık beklemeden yol gösterir. Şarjör hep kendiliğinden dolar; elle doldurmak için hızlı menüde R var.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "78a406026c66803b5a6e54bef2112de0",
-   "boyut": 35898368
+   "md5": "29370100e763d4d072e451ec0e6ba1c0",
+   "boyut": 35899392
   },
   {
    "dosya": "telsiz.dat",
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s139/YankiSavaslari.apk",
-  "md5": "1df25155962669173ece9fa176c72fa2",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s140/YankiSavaslari.apk",
+  "md5": "a02fa31d89241f8de9ac709978041ced",
   "boyut": 109290083
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
