@@ -1,13 +1,13 @@
 {
- "surum": 140,
- "ad": "Beta 1, sürüm 140",
- "notlar": "Hedef seçmek için sağ tarafta aşağı kaydır; sol taraftaki üç dokunuş kalktı. Sol çift dokunuş artık beklemeden yol gösterir. Şarjör hep kendiliğinden dolar; elle doldurmak için hızlı menüde R var.",
+ "surum": 141,
+ "ad": "Beta 1, sürüm 141",
+ "notlar": "Oyun artık telefonda klavye tuşu söylemiyor: T tuşuna bas yerine sağ tarafta yukarı fırlat, K yerine sol üst köşeye dokun gibi telefondaki hareketi söylüyor. Telsizde bir tuş geçerse konuşmadan sonra telefondaki karşılığı okunuyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "29370100e763d4d072e451ec0e6ba1c0",
-   "boyut": 35899392
+   "md5": "0468bbebd86a4b411c5db270951ad590",
+   "boyut": 35909120
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s140/YankiSavaslari.apk",
-  "md5": "a02fa31d89241f8de9ac709978041ced",
-  "boyut": 109290083
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s141/YankiSavaslari.apk",
+  "md5": "edab2a676ef608dec2c618bf5f85916c",
+  "boyut": 109302371
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
