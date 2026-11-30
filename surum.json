@@ -1,13 +1,13 @@
 {
- "surum": 138,
- "ad": "Beta 1, sürüm 138",
- "notlar": "Eğitim kampı telefon için yenilendi: dönmeyi, nişan almayı, ileri ve yana yürümeyi dokunarak deneyerek öğrenirsin. Hikâyede sol tarafa çift dokununca gideceğin yöne döndürür.",
+ "surum": 139,
+ "ad": "Beta 1, sürüm 139",
+ "notlar": "Yeni otomatik yardımlar: şarjör kendiliğinden dolar, mermi bitince silah değişir, en yakın düşmana kilitlenirsin, eşyalar yanına varınca alınır. Ayarlar'dan kapatılabilir.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "c029986a0250b744b151121315d16777",
-   "boyut": 35892736
+   "md5": "78a406026c66803b5a6e54bef2112de0",
+   "boyut": 35898368
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s138/YankiSavaslari.apk",
-  "md5": "a2cd653e96164ebb2cc6be498a9bca63",
-  "boyut": 109273699
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s139/YankiSavaslari.apk",
+  "md5": "1df25155962669173ece9fa176c72fa2",
+  "boyut": 109290083
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
