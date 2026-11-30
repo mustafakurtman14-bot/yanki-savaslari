@@ -1,13 +1,13 @@
 {
- "surum": 134,
- "ad": "Beta 1, sürüm 134",
- "notlar": "Sesli konuşmada söylenenin karşı tarafta iki kez duyulması düzeltildi. Çevrimiçinde donmalar da giderildi.",
+ "surum": 135,
+ "ad": "Beta 1, sürüm 135",
+ "notlar": "Çevrimiçinde oda kodu kalktı: Odaya katıl deyince açık odalar, oda sahibinin adıyla listelenir. Oyunculara Kartal, Bozkurt, Şimşek gibi kod adları verilir.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "03b37b43916d1f03f7f3086bdca51b35",
-   "boyut": 35867648
+   "md5": "80de9f052cb70d0e227e0d6302f81c8e",
+   "boyut": 35877376
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s134/YankiSavaslari.apk",
-  "md5": "752db9c7dc465440adcc3486250d6e63",
-  "boyut": 109245027
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s135/YankiSavaslari.apk",
+  "md5": "7f737afdb50b1145d775626cbaef06c1",
+  "boyut": 109257315
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
