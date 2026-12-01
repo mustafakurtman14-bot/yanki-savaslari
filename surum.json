@@ -1,13 +1,13 @@
 {
- "surum": 143,
- "ad": "Beta 1, sürüm 143",
- "notlar": "Ana menüden Filmleri izle kaldırıldı; filmler hikâyede yine oynuyor. Ana menüdeki WhatsApp grubumuza katıl satırıyla oyunun grubuna katılabilirsin.",
+ "surum": 144,
+ "ad": "Beta 1, sürüm 144",
+ "notlar": "Çevrimiçi modda beş yeni mod: Bomba Görevi, Silah Merdiveni, Son Kalan, Yeniden İniş ve Yağma. Bomba sendeyse hedefte kurarsın, savunurken çözersin; battle royale modlarında sandık açar, satın alma noktasından alırsın. Odadaki herkesin oyunu güncel olmalı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "756e3cfb0682531bf39d3ea16d7da179",
-   "boyut": 35911680
+   "md5": "e2d2384a3d7430221115ae79a411992c",
+   "boyut": 35992064
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s143/YankiSavaslari.apk",
-  "md5": "1b70ee78de0b8f39d8d59892f59c7d14",
-  "boyut": 109306467
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s144/YankiSavaslari.apk",
+  "md5": "8095e06d1cbc4927b7dde67f03a30932",
+  "boyut": 109412963
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
