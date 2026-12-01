@@ -1,13 +1,13 @@
 {
- "surum": 141,
- "ad": "Beta 1, sürüm 141",
- "notlar": "Oyun artık telefonda klavye tuşu söylemiyor: T tuşuna bas yerine sağ tarafta yukarı fırlat, K yerine sol üst köşeye dokun gibi telefondaki hareketi söylüyor. Telsizde bir tuş geçerse konuşmadan sonra telefondaki karşılığı okunuyor.",
+ "surum": 142,
+ "ad": "Beta 1, sürüm 142",
+ "notlar": "Oyunun WhatsApp grubu açıldı! Ana menüde WhatsApp grubumuza katıl satırını seçince grup açılır; gruba katılıp oyun hakkında konuşabilir, öneri ve hata bildirebilirsin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "0468bbebd86a4b411c5db270951ad590",
-   "boyut": 35909120
+   "md5": "9d99d021e9adf7d575a9823f31aa9e63",
+   "boyut": 35911168
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s141/YankiSavaslari.apk",
-  "md5": "edab2a676ef608dec2c618bf5f85916c",
-  "boyut": 109302371
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s142/YankiSavaslari.apk",
+  "md5": "fddc9d871db1a723cd5bc5554602d796",
+  "boyut": 109306467
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
