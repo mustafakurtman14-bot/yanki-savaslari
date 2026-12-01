@@ -1,13 +1,13 @@
 {
- "surum": 144,
- "ad": "Beta 1, sürüm 144",
- "notlar": "Çevrimiçi modda beş yeni mod: Bomba Görevi, Silah Merdiveni, Son Kalan, Yeniden İniş ve Yağma. Bomba sendeyse hedefte kurarsın, savunurken çözersin; battle royale modlarında sandık açar, satın alma noktasından alırsın. Odadaki herkesin oyunu güncel olmalı.",
+ "surum": 145,
+ "ad": "Beta 1, sürüm 145",
+ "notlar": "Üç yeni harita: Eski Rafineri, Kanal Mahallesi ve Dağ Köyü. Bomba Görevi'nde yeni sesler: kurarken ince bipler ve hızlanan geri sayım. Önceki sürümde beş mod çevrimiçine geldi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "e2d2384a3d7430221115ae79a411992c",
-   "boyut": 35992064
+   "md5": "66e8383d3f62084bd5b7b889332f9f47",
+   "boyut": 36037632
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s144/YankiSavaslari.apk",
-  "md5": "8095e06d1cbc4927b7dde67f03a30932",
-  "boyut": 109412963
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s145/YankiSavaslari.apk",
+  "md5": "61aba4868ff40e906d8eea4a7eb5f47d",
+  "boyut": 109458019
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
