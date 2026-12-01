@@ -1,13 +1,13 @@
 {
- "surum": 142,
- "ad": "Beta 1, sürüm 142",
- "notlar": "Oyunun WhatsApp grubu açıldı! Ana menüde WhatsApp grubumuza katıl satırını seçince grup açılır; gruba katılıp oyun hakkında konuşabilir, öneri ve hata bildirebilirsin.",
+ "surum": 143,
+ "ad": "Beta 1, sürüm 143",
+ "notlar": "Ana menüden Filmleri izle kaldırıldı; filmler hikâyede yine oynuyor. Ana menüdeki WhatsApp grubumuza katıl satırıyla oyunun grubuna katılabilirsin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "9d99d021e9adf7d575a9823f31aa9e63",
-   "boyut": 35911168
+   "md5": "756e3cfb0682531bf39d3ea16d7da179",
+   "boyut": 35911680
   },
   {
    "dosya": "telsiz.dat",
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s142/YankiSavaslari.apk",
-  "md5": "fddc9d871db1a723cd5bc5554602d796",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s143/YankiSavaslari.apk",
+  "md5": "1b70ee78de0b8f39d8d59892f59c7d14",
   "boyut": 109306467
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
