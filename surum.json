@@ -1,13 +1,13 @@
 {
- "surum": 145,
- "ad": "Beta 1, sürüm 145",
- "notlar": "Üç yeni harita: Eski Rafineri, Kanal Mahallesi ve Dağ Köyü. Bomba Görevi'nde yeni sesler: kurarken ince bipler ve hızlanan geri sayım. Önceki sürümde beş mod çevrimiçine geldi.",
+ "surum": 146,
+ "ad": "Beta 1, sürüm 146",
+ "notlar": "Oyun artık İngilizce de oynanabiliyor: Ayarlar'daki Dil satırından Türkçe, English ya da Otomatik seçilir. Telsiz konuşmaları ve filmler Türkçe kalır. The game can now be played in English too.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "66e8383d3f62084bd5b7b889332f9f47",
-   "boyut": 36037632
+   "md5": "02a24515a98f04fbdfefa323426e3197",
+   "boyut": 36620288
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s145/YankiSavaslari.apk",
-  "md5": "61aba4868ff40e906d8eea4a7eb5f47d",
-  "boyut": 109458019
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s146/YankiSavaslari.apk",
+  "md5": "844785c8bef603daaf23f2be4bef069f",
+  "boyut": 110006883
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
