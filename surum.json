@@ -1,13 +1,13 @@
 {
- "surum": 150,
- "ad": "Beta 1, sürüm 150",
- "notlar": "Bomba Görevi'nde hedefler artık ses çıkarıyor: A iki kalın, B üç ince vuruş. Hedefe girince haber veriliyor; sol tarafa çift dokununca en yakın hedefe dönüyorsun.",
+ "surum": 151,
+ "ad": "Beta 1, sürüm 151",
+ "notlar": "Haritadaki yerlere radarla gidebilirsin: hızlı menüdeki yerler satırı bir yeri işaretler, oradan radar sesi gelir. Sol tarafa çift dokununca o yere dönüyorsun; varınca radar susuyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "2986bac6453bda15192db673dfba0438",
-   "boyut": 37863424
+   "md5": "b1cf35fb770e8956637da5ef74ea5830",
+   "boyut": 37089792
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s150/YankiSavaslari.apk",
-  "md5": "9a56af4038b697af4e4d4622badced31",
-  "boyut": 111522403
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s151/YankiSavaslari.apk",
+  "md5": "23940d9c2e597087664775fac7eb55bf",
+  "boyut": 110060131
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
