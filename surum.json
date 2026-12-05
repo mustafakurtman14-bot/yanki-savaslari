@@ -1,13 +1,13 @@
 {
- "surum": 150,
- "ad": "Beta 1, sürüm 150",
- "notlar": "Çatışma düzeldi: botlar artık cihazı taşıyor ve bölgelere giriyor. Bölge Kontrolü bölgeye girdiğini ve çıktığını söylüyor.",
+ "surum": 153,
+ "ad": "Beta 1, sürüm 153",
+ "notlar": "Çatışma düzeldi: botlar artık cihazı taşıyor ve bölgelere giriyor, Bölge Kontrolü bölgeye girdiğini ve çıktığını söylüyor. Önceki sürümde: yeni harita Demir Döküm Fabrikası.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "8182e9d9b563d8ce526f32667d405b5f",
-   "boyut": 37053952
+   "md5": "e80acafe0ee2eb7040bc3be8af417049",
+   "boyut": 37152256
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s150/YankiSavaslari.apk",
-  "md5": "e82ea27944186b8eb3d97826c89bb85e",
-  "boyut": 110486115
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s153/YankiSavaslari.apk",
+  "md5": "4b46074c0967141aa29b2f80b7e5c7a7",
+  "boyut": 110592611
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
