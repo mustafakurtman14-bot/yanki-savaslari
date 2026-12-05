@@ -1,13 +1,13 @@
 {
- "surum": 151,
- "ad": "Beta 1, sürüm 151",
- "notlar": "Haritadaki yerlere radarla gidebilirsin: hızlı menüdeki yerler satırı bir yeri işaretler, oradan radar sesi gelir. Sol tarafa çift dokununca o yere dönüyorsun; varınca radar susuyor.",
+ "surum": 152,
+ "ad": "Beta 1, sürüm 152",
+ "notlar": "Yeni harita: Demir Döküm Fabrikası. Çatışma'da ve çevrimiçinde seçebilirsin. Gizli kanal, balkon, şalter, geçen tren ve cam kırıkları var. Bomba Görevi'nde tur değişince taraflar yer değiştirir.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "b1cf35fb770e8956637da5ef74ea5830",
-   "boyut": 37089792
+   "md5": "9a292bb857d00a66b2deb41f1da28b23",
+   "boyut": 37137408
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s151/YankiSavaslari.apk",
-  "md5": "23940d9c2e597087664775fac7eb55bf",
-  "boyut": 110060131
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s152/YankiSavaslari.apk",
+  "md5": "dd847112c87c0acfa54f68a327b5c40f",
+  "boyut": 110109283
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
