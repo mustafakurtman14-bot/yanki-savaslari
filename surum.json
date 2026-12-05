@@ -1,13 +1,13 @@
 {
- "surum": 149,
- "ad": "Beta 1, sürüm 149",
- "notlar": "Çatışma, Son Siper ve Sızma artık ana menüde Hikâye modunun altındaki Operasyonlar bölümünde.",
+ "surum": 150,
+ "ad": "Beta 1, sürüm 150",
+ "notlar": "Bomba Görevi'nde hedefler artık ses çıkarıyor: A iki kalın, B üç ince vuruş. Hedefe girince haber veriliyor; sol tarafa çift dokununca en yakın hedefe dönüyorsun.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "fe2d3d3da71560dab1e1d727b355a859",
-   "boyut": 37038592
+   "md5": "2986bac6453bda15192db673dfba0438",
+   "boyut": 37863424
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s149/YankiSavaslari.apk",
-  "md5": "ae3cda64ca005706702fd3e04299e3bf",
-  "boyut": 110473827
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s150/YankiSavaslari.apk",
+  "md5": "9a56af4038b697af4e4d4622badced31",
+  "boyut": 111522403
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
