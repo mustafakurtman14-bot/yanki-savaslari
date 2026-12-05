@@ -1,13 +1,13 @@
 {
- "surum": 148,
- "ad": "Beta 1, sürüm 148",
- "notlar": "Çevrimiçi lobide oda açan, harita, nişan yardımı, bot ve mod ayarlarını artık sol ve sağ oklarla da değiştirebiliyor.",
+ "surum": 149,
+ "ad": "Beta 1, sürüm 149",
+ "notlar": "Çatışma, Son Siper ve Sızma artık ana menüde Hikâye modunun altındaki Operasyonlar bölümünde.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "a9c9d2090d484cbaaaf6a7e5ed2f030f",
-   "boyut": 37033472
+   "md5": "fe2d3d3da71560dab1e1d727b355a859",
+   "boyut": 37038592
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s148/YankiSavaslari.apk",
-  "md5": "77cacc45bee117c73b4a95edf932105e",
-  "boyut": 110465635
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s149/YankiSavaslari.apk",
+  "md5": "ae3cda64ca005706702fd3e04299e3bf",
+  "boyut": 110473827
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
