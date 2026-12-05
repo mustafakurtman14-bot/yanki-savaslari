@@ -1,13 +1,13 @@
 {
- "surum": 152,
- "ad": "Beta 1, sürüm 152",
- "notlar": "Yeni harita: Demir Döküm Fabrikası. Çatışma'da ve çevrimiçinde seçebilirsin. Gizli kanal, balkon, şalter, geçen tren ve cam kırıkları var. Bomba Görevi'nde tur değişince taraflar yer değiştirir.",
+ "surum": 150,
+ "ad": "Beta 1, sürüm 150",
+ "notlar": "Çatışma düzeldi: botlar artık cihazı taşıyor ve bölgelere giriyor. Bölge Kontrolü bölgeye girdiğini ve çıktığını söylüyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "9a292bb857d00a66b2deb41f1da28b23",
-   "boyut": 37137408
+   "md5": "8182e9d9b563d8ce526f32667d405b5f",
+   "boyut": 37053952
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s152/YankiSavaslari.apk",
-  "md5": "dd847112c87c0acfa54f68a327b5c40f",
-  "boyut": 110109283
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s150/YankiSavaslari.apk",
+  "md5": "e82ea27944186b8eb3d97826c89bb85e",
+  "boyut": 110486115
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
