@@ -1,13 +1,13 @@
 {
- "surum": 156,
- "ad": "Beta 1, sürüm 156",
- "notlar": "Şarjör değiştirirken artık haber veriliyor: şarjör değişirken ateşe basarsan kaç saniye kaldığı söylenir, şarjör bitince kısa bir hazır sesi duyarsın. Ağır makineli tüfek gibi bazı silahların şarjörü 5 saniyeye kadar sürer. Bomba Görevi'nin satın alma menüsünde Space artık bir şey yapmaz. Önceki sürümde: Bomba Görevi'nde tur başında satın alma.",
+ "surum": 157,
+ "ad": "Beta 1, sürüm 157",
+ "notlar": "Toplu tabancanın sesi değişti: artık gerçek bir .357 Magnum toplu tabancanın atış sesi. Çevrimiçinde Bomba Görevi gibi modlarda odayı açan artık tek başına da maça başlayabiliyor; boş yerleri botlar dolduruyor. Önceki sürümde: şarjör değişirken kalan süre söyleniyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "1bf7b1c63e164c42334f642a266d2401",
-   "boyut": 39712768
+   "md5": "387636667a14baae226c7ae76facaefc",
+   "boyut": 39675904
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s156/YankiSavaslari.apk",
-  "md5": "0b51520c9318a7430bfc2809a2da74c3",
-  "boyut": 112100011
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s157/YankiSavaslari.apk",
+  "md5": "deb98dc3be6bced17da86c821e13107e",
+  "boyut": 112112299
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
