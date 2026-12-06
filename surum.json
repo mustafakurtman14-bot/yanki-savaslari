@@ -1,13 +1,13 @@
 {
- "surum": 154,
- "ad": "Beta 1, sürüm 154",
- "notlar": "Demir Döküm Fabrikası yenilendi: artık açık havada. Makine uğultuları kalktı, yerine kuş sesli bir açık hava sesi geldi. Her bölgenin kendi sesi ve zemini var: avluda ağaçlar ve kuru yapraklar, döküm ocağında tıkırdayan metal ve taş, bakım odasında çarpan sac kapak, kalıp atölyesinde damlayan su ve toprak, depoda dalgalanan branda ve tahta. Bir kapıya yaklaşınca kapıdan tok tok sesi gelir; dibine gelince kapının nereye açıldığı okunur. Bu haritada F tuşu bölgenin neresinde olduğunu ve en yakın üç çıkışı söyler. İçeriler hafif yankılıdır. Önceki sürümde: Çatışma'da botlar çatışırken de hedefe gidiyor.",
+ "surum": 155,
+ "ad": "Beta 1, sürüm 155",
+ "notlar": "Yeni: Bomba Görevi'nde tur başında satın alma. Her tur başında oyun durur ve satın alma menüsü açılır: maç parasıyla silah, zırh, el bombası, taktik teçhizat ve savunmada imha kiti alırsın. Telefonda sağa ve sola kaydırarak gezer, iki kez dokunarak alırsın. Tabanca her tur ücretsiz. Vuruş, bomba kurma ve çözme, tur kazanmak para getirir; kaybeden takım da para alır. Turdan sağ çıkarsan eşyaların kalır, ölürsen gider. Botlar da paralarına göre alışveriş yapar. İstemezsen Çatışma menüsünden kapatabilirsin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "90513ac11e6a9b0bb803ad5815bb8d60",
-   "boyut": 39669248
+   "md5": "3968e03c0becf48d3074a6d7a75e85d0",
+   "boyut": 39709184
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s154/YankiSavaslari.apk",
-  "md5": "a810ef5ea967e045375e6512a9d29554",
-  "boyut": 112038571
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s155/YankiSavaslari.apk",
+  "md5": "bfe727d71af352db6f4c20fa11c250e9",
+  "boyut": 112095915
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
