@@ -1,13 +1,13 @@
 {
- "surum": 153,
- "ad": "Beta 1, sürüm 153",
- "notlar": "Çatışma düzeldi: botlar artık cihazı taşıyor ve bölgelere giriyor, Bölge Kontrolü bölgeye girdiğini ve çıktığını söylüyor. Önceki sürümde: yeni harita Demir Döküm Fabrikası.",
+ "surum": 154,
+ "ad": "Beta 1, sürüm 154",
+ "notlar": "Demir Döküm Fabrikası yenilendi: artık açık havada. Makine uğultuları kalktı, yerine kuş sesli bir açık hava sesi geldi. Her bölgenin kendi sesi ve zemini var: avluda ağaçlar ve kuru yapraklar, döküm ocağında tıkırdayan metal ve taş, bakım odasında çarpan sac kapak, kalıp atölyesinde damlayan su ve toprak, depoda dalgalanan branda ve tahta. Bir kapıya yaklaşınca kapıdan tok tok sesi gelir; dibine gelince kapının nereye açıldığı okunur. Bu haritada F tuşu bölgenin neresinde olduğunu ve en yakın üç çıkışı söyler. İçeriler hafif yankılıdır. Önceki sürümde: Çatışma'da botlar çatışırken de hedefe gidiyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "e80acafe0ee2eb7040bc3be8af417049",
-   "boyut": 37152256
+   "md5": "90513ac11e6a9b0bb803ad5815bb8d60",
+   "boyut": 39669248
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s153/YankiSavaslari.apk",
-  "md5": "4b46074c0967141aa29b2f80b7e5c7a7",
-  "boyut": 110592611
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s154/YankiSavaslari.apk",
+  "md5": "a810ef5ea967e045375e6512a9d29554",
+  "boyut": 112038571
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
