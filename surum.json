@@ -1,13 +1,13 @@
 {
- "surum": 157,
- "ad": "Beta 1, sürüm 157",
- "notlar": "Toplu tabancanın sesi değişti: artık gerçek bir .357 Magnum toplu tabancanın atış sesi. Çevrimiçinde Bomba Görevi gibi modlarda odayı açan artık tek başına da maça başlayabiliyor; boş yerleri botlar dolduruyor. Önceki sürümde: şarjör değişirken kalan süre söyleniyor.",
+ "surum": 158,
+ "ad": "Beta 1, sürüm 158",
+ "notlar": "Dört silahın sesi gerçek kayıtlarla değişti: tabanca, AK-47, keskin nişancı tüfeği ve pompalı artık gerçek silahların atış sesi. Önceki sürümde: toplu tabancanın sesi gerçek bir .357 Magnum oldu.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "387636667a14baae226c7ae76facaefc",
-   "boyut": 39675904
+   "md5": "fd8152b7f707120367cd40fe1422738f",
+   "boyut": 39053824
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s157/YankiSavaslari.apk",
-  "md5": "deb98dc3be6bced17da86c821e13107e",
-  "boyut": 112112299
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s158/YankiSavaslari.apk",
+  "md5": "f08edc2216400f0399b738f6ee144e9e",
+  "boyut": 112091819
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
