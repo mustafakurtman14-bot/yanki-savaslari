@@ -1,13 +1,13 @@
 {
- "surum": 155,
- "ad": "Beta 1, sürüm 155",
- "notlar": "Yeni: Bomba Görevi'nde tur başında satın alma. Her tur başında oyun durur ve satın alma menüsü açılır: maç parasıyla silah, zırh, el bombası, taktik teçhizat ve savunmada imha kiti alırsın. Telefonda sağa ve sola kaydırarak gezer, iki kez dokunarak alırsın. Tabanca her tur ücretsiz. Vuruş, bomba kurma ve çözme, tur kazanmak para getirir; kaybeden takım da para alır. Turdan sağ çıkarsan eşyaların kalır, ölürsen gider. Botlar da paralarına göre alışveriş yapar. İstemezsen Çatışma menüsünden kapatabilirsin.",
+ "surum": 156,
+ "ad": "Beta 1, sürüm 156",
+ "notlar": "Şarjör değiştirirken artık haber veriliyor: şarjör değişirken ateşe basarsan kaç saniye kaldığı söylenir, şarjör bitince kısa bir hazır sesi duyarsın. Ağır makineli tüfek gibi bazı silahların şarjörü 5 saniyeye kadar sürer. Bomba Görevi'nin satın alma menüsünde Space artık bir şey yapmaz. Önceki sürümde: Bomba Görevi'nde tur başında satın alma.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "3968e03c0becf48d3074a6d7a75e85d0",
-   "boyut": 39709184
+   "md5": "1bf7b1c63e164c42334f642a266d2401",
+   "boyut": 39712768
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s155/YankiSavaslari.apk",
-  "md5": "bfe727d71af352db6f4c20fa11c250e9",
-  "boyut": 112095915
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s156/YankiSavaslari.apk",
+  "md5": "0b51520c9318a7430bfc2809a2da74c3",
+  "boyut": 112100011
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
