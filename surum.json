@@ -1,13 +1,13 @@
 {
- "surum": 158,
- "ad": "Beta 1, sürüm 158",
- "notlar": "Dört silahın sesi gerçek kayıtlarla değişti: tabanca, AK-47, keskin nişancı tüfeği ve pompalı artık gerçek silahların atış sesi. Önceki sürümde: toplu tabancanın sesi gerçek bir .357 Magnum oldu.",
+ "surum": 159,
+ "ad": "Beta 1, sürüm 159",
+ "notlar": "Yağma ve öbür battle royale modlarında yerlerin sesleri artık kolayca ayrılıyor: sandık gıcırdayan tahta kapak, satın alma noktası yazar kasa, teslim noktası helikopter, sözleşme tableti telsiz cızırtısı, yerdeki para bozuk para, işaretli hedef sonar. Önceki sürümde: dört silahın sesi gerçek kayıtlarla değişti.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "fd8152b7f707120367cd40fe1422738f",
-   "boyut": 39053824
+   "md5": "a34f7a7a930746394ea93ac6f78581c6",
+   "boyut": 39754240
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s158/YankiSavaslari.apk",
-  "md5": "f08edc2216400f0399b738f6ee144e9e",
-  "boyut": 112091819
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s159/YankiSavaslari.apk",
+  "md5": "e693a217cfebd50b11c45b8fdf98d3f7",
+  "boyut": 112231532
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
