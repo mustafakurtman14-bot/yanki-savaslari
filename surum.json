@@ -1,13 +1,13 @@
 {
- "surum": 159,
- "ad": "Beta 1, sürüm 159",
- "notlar": "Yağma ve öbür battle royale modlarında yerlerin sesleri artık kolayca ayrılıyor: sandık gıcırdayan tahta kapak, satın alma noktası yazar kasa, teslim noktası helikopter, sözleşme tableti telsiz cızırtısı, yerdeki para bozuk para, işaretli hedef sonar. Önceki sürümde: dört silahın sesi gerçek kayıtlarla değişti.",
+ "surum": 160,
+ "ad": "Beta 1, sürüm 160",
+ "notlar": "Ayarlar düzeldi: telefonda artık bilgisayarın ayarları, bilgisayarda da telefonun ayarları görünmüyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "a34f7a7a930746394ea93ac6f78581c6",
-   "boyut": 39754240
+   "md5": "d300dff45c9e324527ee2f9088e2b3f6",
+   "boyut": 38959616
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s159/YankiSavaslari.apk",
-  "md5": "e693a217cfebd50b11c45b8fdf98d3f7",
-  "boyut": 112231532
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s160/YankiSavaslari.apk",
+  "md5": "552f6e628e083b26f27804a5ae7fa704",
+  "boyut": 111211628
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
