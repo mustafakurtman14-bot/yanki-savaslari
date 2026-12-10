@@ -1,134 +1,14 @@
 {
- "surum": 163,
- "ad": "Beta 1, sürüm 163",
- "notlar": "Yeni: 3 boyutlu görüntü. Gören arkadaşların artık oyunu ekrandan da takip edip oynayabilir: oyuncunun gözünden bakan görünüm, yürüyen ve ateş eden askerler, elinde silah, köşede küçük harita. Telefonda Ayarlar'daki Görüntü satırından açılır. Oyun yine tamamen sesle oynanır, seste hiçbir şey değişmedi.",
+ "surum": 164,
+ "ad": "Beta 1, sürüm 164, geliştirici denemesi",
+ "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın 1. bölümü. Hikâye modu menüsünün başındaki Yeni hikâye satırından açılır.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "2921ea6fc1c898f6100523b2e1914a58",
-   "boyut": 39093760
-  },
-  {
-   "dosya": "telsiz.dat",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/telsiz.dat",
-   "md5": "a82883a45741003ff4660f53b9558079",
-   "boyut": 84097248
-  },
-  {
-   "dosya": "nvdaControllerClient64.dll",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/nvdaControllerClient64.dll",
-   "md5": "04968fa4708c2ca92edaab379ea9e845",
-   "boyut": 153600
-  },
-  {
-   "dosya": "giris_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/giris_filmi.wav",
-   "md5": "3583478a2899de916124977919c7c745",
-   "boyut": 1719390
-  },
-  {
-   "dosya": "onsoz_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/onsoz_filmi.wav",
-   "md5": "878ffc04a724853a5b4dc20b795069b2",
-   "boyut": 1366110
-  },
-  {
-   "dosya": "sezon1_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon1_filmi.wav",
-   "md5": "c9329e05f636560db455bc417c68688f",
-   "boyut": 1512542
-  },
-  {
-   "dosya": "sezon2_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon2_filmi.wav",
-   "md5": "9829c8e1b45f3c5e95350e049322b6fd",
-   "boyut": 1437790
-  },
-  {
-   "dosya": "sezon3_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon3_filmi.wav",
-   "md5": "4e95ac888b804387d6aa10eeb408d432",
-   "boyut": 1240158
-  },
-  {
-   "dosya": "sezon4_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon4_filmi.wav",
-   "md5": "833bd8eba21bdcc726db904dcd93adab",
-   "boyut": 1188958
-  },
-  {
-   "dosya": "sezon5_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon5_filmi.wav",
-   "md5": "839bc58453afa583840dcd9c55f76f06",
-   "boyut": 1117278
-  },
-  {
-   "dosya": "sezon6_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon6_filmi.wav",
-   "md5": "c2d1bfbf0d5abd07e34b6112d92358df",
-   "boyut": 1079390
-  },
-  {
-   "dosya": "sezon6a_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/sezon6a_filmi.wav",
-   "md5": "53d3bf8ba04cd5074fedeceee6aaaaed",
-   "boyut": 1112158
-  },
-  {
-   "dosya": "final_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/final_filmi.wav",
-   "md5": "64103cf326a93101e1a3bc25b2e10e34",
-   "boyut": 1161310
-  },
-  {
-   "dosya": "s7_bos_firin_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_bos_firin_filmi.wav",
-   "md5": "7e57430740cda18da5eaaad2e7c17f1a",
-   "boyut": 1578078
-  },
-  {
-   "dosya": "s7_demirin_kapisi_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_demirin_kapisi_filmi.wav",
-   "md5": "5569b04935427a7af0e0388a9f7bece1",
-   "boyut": 2394206
-  },
-  {
-   "dosya": "s7_derenin_kiyisi_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_derenin_kiyisi_filmi.wav",
-   "md5": "58ffcad0974af9eea0a346dedbeef8e3",
-   "boyut": 1892446
-  },
-  {
-   "dosya": "s7_kesik_telsiz_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_kesik_telsiz_filmi.wav",
-   "md5": "0413dcfa65dff2a7fe7b387159783bdb",
-   "boyut": 1519710
-  },
-  {
-   "dosya": "s7_kirik_yanki2_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_kirik_yanki2_filmi.wav",
-   "md5": "4efc78f4b51763f84a06994bcffcc2bb",
-   "boyut": 1653854
-  },
-  {
-   "dosya": "s7_kirik_yanki_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_kirik_yanki_filmi.wav",
-   "md5": "eed4e306808a56229c333c74254e6b44",
-   "boyut": 2047070
-  },
-  {
-   "dosya": "s7_sahte_ses_filmi.wav",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/s7_sahte_ses_filmi.wav",
-   "md5": "d852decc5c152b55112f667b02dc1891",
-   "boyut": 1699934
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "91b2ca6cef5ba5b95f746acd161b22c0",
+   "boyut": 39327744
   }
  ],
- "android": {
-  "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s163/YankiSavaslari.apk",
-  "md5": "084b4bd00742794f93ca603bdddf106b",
-  "boyut": 111432812
- },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
