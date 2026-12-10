@@ -1,13 +1,13 @@
 {
- "surum": 161,
- "ad": "Beta 1, sürüm 161",
- "notlar": "Yağma'da Z listesinin başında artık teslim noktaları, satın alma noktaları, tabletler, en yakın sandıklar ve yerdeki para var. Birini işaretle, radar sesi oradan gelir, sol tarafa çift dokunuş seni oraya götürür.",
+ "surum": 162,
+ "ad": "Beta 1, sürüm 162",
+ "notlar": "Yağma'da sandıkların sesi artık daha belirgin ve yumuşak; sandıkları biraz daha uzaktan duyuyorsun.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "0c745b60e9d1303d3cedeb048bc8e759",
-   "boyut": 39768576
+   "md5": "ba9ad8604957a1c541a07815019a8ec5",
+   "boyut": 39770624
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s161/YankiSavaslari.apk",
-  "md5": "adaf486bc630e39c455bc53fcaca04a3",
-  "boyut": 112243820
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s162/YankiSavaslari.apk",
+  "md5": "dcca4673f633d6cc72396467adf2d9c7",
+  "boyut": 112247916
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
