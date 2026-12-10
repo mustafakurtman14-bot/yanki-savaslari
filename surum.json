@@ -1,13 +1,13 @@
 {
- "surum": 162,
- "ad": "Beta 1, sürüm 162",
- "notlar": "Yağma'da sandıkların sesi artık daha belirgin ve yumuşak; sandıkları biraz daha uzaktan duyuyorsun.",
+ "surum": 163,
+ "ad": "Beta 1, sürüm 163",
+ "notlar": "Yeni: 3 boyutlu görüntü. Gören arkadaşların artık oyunu ekrandan da takip edip oynayabilir: oyuncunun gözünden bakan görünüm, yürüyen ve ateş eden askerler, elinde silah, köşede küçük harita. Telefonda Ayarlar'daki Görüntü satırından açılır. Oyun yine tamamen sesle oynanır, seste hiçbir şey değişmedi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "ba9ad8604957a1c541a07815019a8ec5",
-   "boyut": 39770624
+   "md5": "2921ea6fc1c898f6100523b2e1914a58",
+   "boyut": 39093760
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s162/YankiSavaslari.apk",
-  "md5": "dcca4673f633d6cc72396467adf2d9c7",
-  "boyut": 112247916
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s163/YankiSavaslari.apk",
+  "md5": "084b4bd00742794f93ca603bdddf106b",
+  "boyut": 111432812
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
