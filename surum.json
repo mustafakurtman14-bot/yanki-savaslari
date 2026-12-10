@@ -1,13 +1,13 @@
 {
- "surum": 160,
- "ad": "Beta 1, sürüm 160",
- "notlar": "Ayarlar düzeldi: telefonda artık bilgisayarın ayarları, bilgisayarda da telefonun ayarları görünmüyor.",
+ "surum": 161,
+ "ad": "Beta 1, sürüm 161",
+ "notlar": "Yağma'da Z listesinin başında artık teslim noktaları, satın alma noktaları, tabletler, en yakın sandıklar ve yerdeki para var. Birini işaretle, radar sesi oradan gelir, sol tarafa çift dokunuş seni oraya götürür.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "d300dff45c9e324527ee2f9088e2b3f6",
-   "boyut": 38959616
+   "md5": "0c745b60e9d1303d3cedeb048bc8e759",
+   "boyut": 39768576
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s160/YankiSavaslari.apk",
-  "md5": "552f6e628e083b26f27804a5ae7fa704",
-  "boyut": 111211628
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s161/YankiSavaslari.apk",
+  "md5": "adaf486bc630e39c455bc53fcaca04a3",
+  "boyut": 112243820
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
