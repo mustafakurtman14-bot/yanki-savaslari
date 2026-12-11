@@ -1,13 +1,13 @@
 {
- "surum": 164,
- "ad": "Beta 1, sürüm 164, geliştirici denemesi",
- "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın 1. bölümü. Hikâye modu menüsünün başındaki Yeni hikâye satırından açılır.",
+ "surum": 165,
+ "ad": "Beta 1, sürüm 165, geliştirici denemesi",
+ "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın 2. bölümü, Orman. Yeni hikâye listesinde sol ve sağ ok bölümler arasında geçer.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "91b2ca6cef5ba5b95f746acd161b22c0",
-   "boyut": 39327744
+   "md5": "6a595ffe98b6ce45fbd5ff9bb35d022e",
+   "boyut": 39622656
   }
  ],
  "sunucu": "https://yanki-sunucusu.replit.app"
