@@ -1,13 +1,13 @@
 {
- "surum": 166,
- "ad": "Beta 1, sürüm 166, geliştirici denemesi",
- "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın 3. bölümü, Karlı liman. Yeni hikâye listesinde sol ve sağ ok bölümler arasında geçer.",
+ "surum": 167,
+ "ad": "Beta 1, sürüm 167, geliştirici denemesi",
+ "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın 4. bölümü, Büyük şehir. Yeni hikâye listesinde sol ve sağ ok bölümler arasında geçer.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "4cc11449f96ae874eb07a09be6d5e5f1",
-   "boyut": 39853056
+   "md5": "a8b706e24df78d2c808c8f5cc63c138f",
+   "boyut": 40061440
   }
  ],
  "sunucu": "https://yanki-sunucusu.replit.app"
