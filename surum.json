@@ -1,14 +1,14 @@
 {
- "surum": 167,
- "ad": "Beta 1, sürüm 167, geliştirici denemesi",
- "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın 4. bölümü, Büyük şehir. Yeni hikâye listesinde sol ve sağ ok bölümler arasında geçer.",
- "pc": [
-  {
-   "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "a8b706e24df78d2c808c8f5cc63c138f",
-   "boyut": 40061440
-  }
- ],
- "sunucu": "https://yanki-sunucusu.replit.app"
+  "surum": 168,
+  "ad": "Beta 1, sürüm 168",
+  "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın son bölümü, 5. bölüm, Eve dönüş, ve sonsöz.",
+  "pc": [
+    {
+      "dosya": "YankiSavaslari.exe",
+      "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+      "md5": "5774f32988ce0f637ee914e397a3bc99",
+      "boyut": 40283648
+    }
+  ],
+  "sunucu": "https://yanki-sunucusu.replit.app"
 }
