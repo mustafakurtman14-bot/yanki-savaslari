@@ -1,13 +1,13 @@
 {
- "surum": 163,
- "ad": "Beta 1, sürüm 163",
- "notlar": "Yeni: 3 boyutlu görüntü. Gören arkadaşların artık oyunu ekrandan da takip edip oynayabilir: oyuncunun gözünden bakan görünüm, yürüyen ve ateş eden askerler, elinde silah, köşede küçük harita. Telefonda Ayarlar'daki Görüntü satırından açılır. Oyun yine tamamen sesle oynanır, seste hiçbir şey değişmedi.",
+ "surum": 170,
+ "ad": "Beta 1, sürüm 170",
+ "notlar": "Ana menü sadeleşti: Eğitim kampı ve Teçhizat eğitimi artık tek bir Eğitim bölümünde. Eğitim satırına girince ikisini de seçebilirsin. Önceki sürümde: gören arkadaşlar için 3 boyutlu görüntü geldi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "2921ea6fc1c898f6100523b2e1914a58",
-   "boyut": 39093760
+   "md5": "3f46dc90835bd61663834191ad9a704b",
+   "boyut": 41376256
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s163/YankiSavaslari.apk",
-  "md5": "084b4bd00742794f93ca603bdddf106b",
-  "boyut": 111432812
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s170/YankiSavaslari.apk",
+  "md5": "b0d9cc0fee277f51903df029738fca2c",
+  "boyut": 113570924
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
