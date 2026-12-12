@@ -1,13 +1,13 @@
 {
-  "surum": 171,
-  "ad": "Beta 1, sürüm 171",
-  "notlar": "Eğitim bölümü büyüdü: yedi kategori (Yol bulma, Ses tanıma, Bomba Görevi eğitimi, Çevrimiçi hazırlık, Atış poligonu yeni). Geliştirici denemeleri (yeni hikâye, yeni silah geliştirme) yerinde.",
+  "surum": 172,
+  "ad": "Beta 1, sürüm 172",
+  "notlar": "Geliştirici denemesi: yeni silah geliştirmenin 2. paketi. Ustalık ağacı (Gölge, Fırtına, Kartal), atış poligonu ve ustalık sınavları, haftalık büyük sipariş, atölye 10. seviyeye kadar, Operasyonlar menüsünde atölye, çevrimiçinde eşit silahlar.",
   "pc": [
     {
       "dosya": "YankiSavaslari.exe",
-      "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-      "md5": "3b127cdf44de7c09e86d9852c34f0a82",
-      "boyut": 41497600
+      "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+      "md5": "181004e74bd000a41dcc16abbede8759",
+      "boyut": 40613376
     }
   ],
   "sunucu": "https://yanki-sunucusu.replit.app"
