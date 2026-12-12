@@ -1,13 +1,13 @@
 {
-  "surum": 168,
-  "ad": "Beta 1, sürüm 168",
-  "notlar": "Geliştirici denemesi: yeni hikâye Akıncı'nın son bölümü, 5. bölüm, Eve dönüş, ve sonsöz.",
+  "surum": 169,
+  "ad": "Beta 1, sürüm 169",
+  "notlar": "Geliştirici denemesi: yeni silah geliştirmenin 1. paketi. Silah atölyesinde Usta Rıza, malzemeler, 62 parça, ustalık seviyesi ve günlük siparişler.",
   "pc": [
     {
       "dosya": "YankiSavaslari.exe",
       "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-      "md5": "5774f32988ce0f637ee914e397a3bc99",
-      "boyut": 40283648
+      "md5": "a7d6f80a47263db1f15d4049687b6d1d",
+      "boyut": 40411136
     }
   ],
   "sunucu": "https://yanki-sunucusu.replit.app"
