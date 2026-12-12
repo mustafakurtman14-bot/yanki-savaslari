@@ -1,13 +1,13 @@
 {
-  "surum": 172,
-  "ad": "Beta 1, sürüm 172",
-  "notlar": "Geliştirici denemesi: yeni silah geliştirmenin 2. paketi. Ustalık ağacı (Gölge, Fırtına, Kartal), atış poligonu ve ustalık sınavları, haftalık büyük sipariş, atölye 10. seviyeye kadar, Operasyonlar menüsünde atölye, çevrimiçinde eşit silahlar.",
+  "surum": 173,
+  "ad": "Beta 1, sürüm 173",
+  "notlar": "Geliştirici denemesi: yeni silah geliştirmenin 3. paketi. Usta ve efsanevi parçalar, ek özellikler, parçaların sesi, ses odası ve ince ayar, ateş modu ve dönüşüm takımları, koleksiyon defteri, sezonlar.",
   "pc": [
     {
       "dosya": "YankiSavaslari.exe",
       "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-      "md5": "181004e74bd000a41dcc16abbede8759",
-      "boyut": 40613376
+      "md5": "c5d4efcdb5c6a96563a9c083e4a6428a",
+      "boyut": 40714752
     }
   ],
   "sunucu": "https://yanki-sunucusu.replit.app"
