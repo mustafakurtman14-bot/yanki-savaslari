@@ -1,13 +1,13 @@
 {
-  "surum": 174,
-  "ad": "Beta 1, sürüm 174",
-  "notlar": "Geliştirici denemesi: oyun parası. Hikâye görevlerinden, çevrimiçi galibiyetten, günlük ve haftalık görevlerden kazanılır; ana menüde Oyun parası satırı.",
+  "surum": 175,
+  "ad": "Beta 1, sürüm 175",
+  "notlar": "Geliştirici denemesi: ana menü iki sekmede. Oyna sekmesinde oyun modları, Hesabım ve ayarlar sekmesinde gerisi. Tab tuşu ya da sol ve sağ ok sekme değiştirir.",
   "pc": [
     {
       "dosya": "YankiSavaslari.exe",
       "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-      "md5": "dc47cbddf8aac2fb9f95551d01cd937f",
-      "boyut": 40730624
+      "md5": "eefe0cf6e752f3eb0d8056b4e8faac37",
+      "boyut": 40741376
     }
   ],
   "sunucu": "https://yanki-sunucusu.replit.app"
