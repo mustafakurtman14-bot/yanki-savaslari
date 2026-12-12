@@ -1,13 +1,13 @@
 {
-  "surum": 170,
-  "ad": "Beta 1, sürüm 170",
-  "notlar": "Eğitim kampı ve Teçhizat eğitimi ana menüde tek Eğitim bölümünde. Geliştirici denemeleri (yeni hikâye, yeni silah geliştirme) yerinde.",
+  "surum": 171,
+  "ad": "Beta 1, sürüm 171",
+  "notlar": "Eğitim bölümü büyüdü: yedi kategori (Yol bulma, Ses tanıma, Bomba Görevi eğitimi, Çevrimiçi hazırlık, Atış poligonu yeni). Geliştirici denemeleri (yeni hikâye, yeni silah geliştirme) yerinde.",
   "pc": [
     {
       "dosya": "YankiSavaslari.exe",
       "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-      "md5": "3f46dc90835bd61663834191ad9a704b",
-      "boyut": 41376256
+      "md5": "3b127cdf44de7c09e86d9852c34f0a82",
+      "boyut": 41497600
     }
   ],
   "sunucu": "https://yanki-sunucusu.replit.app"
