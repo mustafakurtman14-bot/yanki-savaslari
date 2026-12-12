@@ -1,13 +1,13 @@
 {
- "surum": 170,
- "ad": "Beta 1, sürüm 170",
- "notlar": "Ana menü sadeleşti: Eğitim kampı ve Teçhizat eğitimi artık tek bir Eğitim bölümünde. Eğitim satırına girince ikisini de seçebilirsin. Önceki sürümde: gören arkadaşlar için 3 boyutlu görüntü geldi.",
+ "surum": 171,
+ "ad": "Beta 1, sürüm 171",
+ "notlar": "Eğitim bölümü büyüdü: yedi kategori var. Yeni: Yol bulma, Ses tanıma, Bomba Görevi eğitimi, Çevrimiçi hazırlık ve Atış poligonu. Her kategoride istediğin dersi seçebilirsin. Önceki sürümde: iki eğitim tek Eğitim bölümünde toplandı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "3f46dc90835bd61663834191ad9a704b",
-   "boyut": 41376256
+   "md5": "3b127cdf44de7c09e86d9852c34f0a82",
+   "boyut": 41497600
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s170/YankiSavaslari.apk",
-  "md5": "b0d9cc0fee277f51903df029738fca2c",
-  "boyut": 113570924
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s171/YankiSavaslari.apk",
+  "md5": "652d67e4dd9831788ebd752be5ed5992",
+  "boyut": 113718380
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
