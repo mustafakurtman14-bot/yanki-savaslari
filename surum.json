@@ -1,13 +1,13 @@
 {
-  "surum": 173,
-  "ad": "Beta 1, sürüm 173",
-  "notlar": "Geliştirici denemesi: yeni silah geliştirmenin 3. paketi. Usta ve efsanevi parçalar, ek özellikler, parçaların sesi, ses odası ve ince ayar, ateş modu ve dönüşüm takımları, koleksiyon defteri, sezonlar.",
+  "surum": 174,
+  "ad": "Beta 1, sürüm 174",
+  "notlar": "Geliştirici denemesi: oyun parası. Hikâye görevlerinden, çevrimiçi galibiyetten, günlük ve haftalık görevlerden kazanılır; ana menüde Oyun parası satırı.",
   "pc": [
     {
       "dosya": "YankiSavaslari.exe",
       "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-      "md5": "c5d4efcdb5c6a96563a9c083e4a6428a",
-      "boyut": 40714752
+      "md5": "dc47cbddf8aac2fb9f95551d01cd937f",
+      "boyut": 40730624
     }
   ],
   "sunucu": "https://yanki-sunucusu.replit.app"
