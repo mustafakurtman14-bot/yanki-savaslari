@@ -1,13 +1,13 @@
 {
- "surum": 189,
- "ad": "Beta 1, sürüm 189 (geliştirici denemesi)",
- "notlar": "Eski Otel'in ana merdiveni artık gerçek dönüşlü merdiven, katlar üst üste: lobiden kuzeye çık, sahanlıkta geri dön, soldaki basamaklardan birinci kata çık. Geçişte ışınlanma yok, yüzün dönmez. Oda 105 bir metre doğuya kaydı.",
+ "surum": 190,
+ "ad": "Beta 1, sürüm 190 (geliştirici denemesi)",
+ "notlar": "Eski Otel'in servis merdiveni de gerçek dönüşlü merdiven, katlar üst üste: sahanlıkta yürüyüp geri dönerek yukarı ya da bodruma geçersin, ışınlanma yok.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "b247e759c837d2ea30249df8974d2820",
-   "boyut": 43892736
+   "md5": "f92c6acba284ff7c8228e634b9708c66",
+   "boyut": 43899904
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s189/YankiSavaslari.apk",
-  "md5": "cd5050d1cb040adb722ddbafeb540a9a",
-  "boyut": 117781612
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s190/YankiSavaslari.apk",
+  "md5": "e4b7ecd3d5f4b30e4c88bf4eef50b3e4",
+  "boyut": 117789804
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
