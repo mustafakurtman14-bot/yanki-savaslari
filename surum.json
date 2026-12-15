@@ -1,13 +1,13 @@
 {
- "surum": 191,
- "ad": "Beta 1, sürüm 191 (geliştirici denemesi)",
- "notlar": "Alışveriş merkezinde de katlar üst üste: yürüyen merdivenler avlunun ortasında, rampa ve servis merdivenleri gerçek eğim, ışınlanma yok.",
+ "surum": 192,
+ "ad": "Beta 1, sürüm 192 (geliştirici denemesi)",
+ "notlar": "Botlar başka kattaki silah sesini tavandan, yerden ve merdiven boşluğundan duyar, sesin geldiği kata gelir. Yürüyüşünü başka kattan neredeyse hiç duymazlar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "85673b6a025e53db2accd273d4b46d3c",
-   "boyut": 43909120
+   "md5": "6e7863293cd634812b44ffd9536c5add",
+   "boyut": 43914752
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s191/YankiSavaslari.apk",
-  "md5": "cd15b40c30aa81060782db34ddd45227",
-  "boyut": 117797996
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s192/YankiSavaslari.apk",
+  "md5": "6aff4111d47724debbca095806cd9d67",
+  "boyut": 117802092
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
