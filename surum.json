@@ -1,13 +1,13 @@
 {
- "surum": 171,
- "ad": "Beta 1, sürüm 171",
- "notlar": "Eğitim bölümü büyüdü: yedi kategori var. Yeni: Yol bulma, Ses tanıma, Bomba Görevi eğitimi, Çevrimiçi hazırlık ve Atış poligonu. Her kategoride istediğin dersi seçebilirsin. Önceki sürümde: iki eğitim tek Eğitim bölümünde toplandı.",
+ "surum": 186,
+ "ad": "Beta 1, sürüm 186",
+ "notlar": "Büyük güncelleme: Yankı Arenası geldi. Silahlarını atölyede geliştir, üç yeni modu (Rehine Kurtarma, Enfekte, Hücum) yeni haritalarda oyna, her akşam 7'den 9'a Arena Gecesi'nde arkadaşlarınla kapış. Botlar daha akıllı. Hurda kalktı, her yerde oyun parası kazanırsın; rütbe ve para bir kez sıfırlandı, hikâye ilerlemen duruyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "3b127cdf44de7c09e86d9852c34f0a82",
-   "boyut": 41497600
+   "md5": "507bb5143a876fa020a471e3bcb63e55",
+   "boyut": 41717760
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s171/YankiSavaslari.apk",
-  "md5": "652d67e4dd9831788ebd752be5ed5992",
-  "boyut": 113718380
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s186/YankiSavaslari.apk",
+  "md5": "e8cd0ac799c84899db411fa5f63e3f8f",
+  "boyut": 114021484
  },
  "sunucu": "https://yanki-sunucusu.replit.app"
 }
