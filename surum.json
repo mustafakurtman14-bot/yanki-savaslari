@@ -1,13 +1,13 @@
 {
- "surum": 187,
- "ad": "Beta 1, sürüm 187 (geliştirici denemesi)",
- "notlar": "Yeni ses motoru: gerçekçi 3D seste her ses kendi yönünün ölçülmüş kulak süzgeciyle çalıyor, önü ve arkayı ayırmak çok daha kolay. Kulaklıkla oyna. Ayarlar'da 3D ses satırında Enter ile ses deneme odası açılır.",
+ "surum": 188,
+ "ad": "Beta 1, sürüm 188 (geliştirici denemesi)",
+ "notlar": "Oda sesi: yakın duvarlardan yansımalar, başka odadaki ses kapıdan dolaşarak gelir. Uzak sesler boğuk ve biraz gecikmeli. Otelde ve alışveriş merkezinde üst kattaki ses tavandan, alt kattaki yerden gelir. Yürüme yardımı: kapıya yönlendirme, eşyanın etrafından dolaşma, takılınca en yakın geçit. Ayarlar'da iki yeni satır.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "0bd8e7092fb210cfb800c1fad4b6fef2",
-   "boyut": 43845120
+   "md5": "12ecf1fe66e2d89b3fd5a137fa3f0224",
+   "boyut": 43884544
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s187/YankiSavaslari.apk",
-  "md5": "24cf4baf7409d7a6b848623e4ec7dd88",
-  "boyut": 117728364
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s188/YankiSavaslari.apk",
+  "md5": "1befb37a54c8477c7d6d15b5304e858c",
+  "boyut": 117773420
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
