@@ -1,13 +1,13 @@
 {
- "surum": 192,
- "ad": "Beta 1, sürüm 192 (geliştirici denemesi)",
- "notlar": "Botlar başka kattaki silah sesini tavandan, yerden ve merdiven boşluğundan duyar, sesin geldiği kata gelir. Yürüyüşünü başka kattan neredeyse hiç duymazlar.",
+ "surum": 194,
+ "ad": "Beta 1, sürüm 194 (geliştirici denemesi)",
+ "notlar": "Çevrimiçi sesli konuşma çok daha net: cızırtı ve metalik ses kalktı, bilgisayarda mikrofon hışırtısı azaltılıyor, sözünün başı kesilmiyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "6e7863293cd634812b44ffd9536c5add",
-   "boyut": 43914752
+   "md5": "901844a102e9809352dce56daf377fd4",
+   "boyut": 42993664
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s192/YankiSavaslari.apk",
-  "md5": "6aff4111d47724debbca095806cd9d67",
-  "boyut": 117802092
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s194/YankiSavaslari.apk",
+  "md5": "2c9a4e69fe498cc46438c7ebd388cdef",
+  "boyut": 116851820
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
