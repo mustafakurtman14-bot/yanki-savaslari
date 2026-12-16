@@ -1,13 +1,13 @@
 {
- "surum": 186,
- "ad": "Beta 1, sürüm 186",
- "notlar": "Büyük güncelleme: Yankı Arenası geldi. Silahlarını atölyede geliştir, üç yeni modu (Rehine Kurtarma, Enfekte, Hücum) yeni haritalarda oyna, her akşam 7'den 9'a Arena Gecesi'nde arkadaşlarınla kapış. Botlar daha akıllı. Hurda kalktı, her yerde oyun parası kazanırsın; rütbe ve para bir kez sıfırlandı, hikâye ilerlemen duruyor.",
+ "surum": 193,
+ "ad": "Beta 1, sürüm 193",
+ "notlar": "Çevrimiçi sesli konuşma çok daha net: cızırtı ve metalik ses kalktı, bilgisayarda mikrofon hışırtısı azaltılıyor, sözünün başı kesilmiyor. En iyi ses için arkadaşın da güncellesin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "507bb5143a876fa020a471e3bcb63e55",
-   "boyut": 41717760
+   "md5": "021a500fad39f583e9103393cab72c0c",
+   "boyut": 41726464
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s186/YankiSavaslari.apk",
-  "md5": "e8cd0ac799c84899db411fa5f63e3f8f",
-  "boyut": 114021484
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s193/YankiSavaslari.apk",
+  "md5": "02e92a65338c082a7a92b71a5e4e35a0",
+  "boyut": 114041964
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
