@@ -1,13 +1,13 @@
 {
- "surum": 196,
- "ad": "Beta 1, sürüm 196 (geliştirici denemesi)",
- "notlar": "Başka kattaki düşmanın radar bibi düzeldi; galeriden görülen alttaki sesler açık ve doğru yönden gelir; sesin boğukluğu yumuşak geçer.",
+ "surum": 197,
+ "ad": "Beta 1, sürüm 197 (geliştirici denemesi)",
+ "notlar": "Alt kattaki sesler aşağıdan, üst kattakiler yukarıdan daha belirgin gelir. Yeni ayar: Yukarı ve aşağı vurgusu. Ses deneme odasında yukarı ve aşağı tahmin oyunu.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "d319367bf7f7566e6ce1b4a8469487f9",
-   "boyut": 43942912
+   "md5": "aadd82a879757348d93c97d4bf938459",
+   "boyut": 43959808
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s196/YankiSavaslari.apk",
-  "md5": "8b4f2d4259e7e5bcd071aef0b48c8750",
-  "boyut": 117838956
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s197/YankiSavaslari.apk",
+  "md5": "fdf28b41acbd2381d79377d0d0bae0ad",
+  "boyut": 117859436
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
