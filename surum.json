@@ -1,13 +1,13 @@
 {
- "surum": 194,
- "ad": "Beta 1, sürüm 194 (geliştirici denemesi)",
- "notlar": "Çevrimiçi sesli konuşma çok daha net: cızırtı ve metalik ses kalktı, bilgisayarda mikrofon hışırtısı azaltılıyor, sözünün başı kesilmiyor.",
+ "surum": 193,
+ "ad": "Beta 1, sürüm 193 (geliştirici denemesi)",
+ "notlar": "Katlar arası görüş ve atış: alışveriş merkezinde galeriden avluya, otelde merdiven boşluğundan görüp ateş edebilirsin; botlar da. Galerinin gerisinde döşeme araya girer.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "901844a102e9809352dce56daf377fd4",
-   "boyut": 42993664
+   "md5": "eff5b237d390bd8f21483ffa2a6e494b",
+   "boyut": 43924992
   },
   {
    "dosya": "telsiz.dat",
@@ -127,8 +127,8 @@
  "android": {
   "dosya": "YankiSavaslari.apk",
   "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s194/YankiSavaslari.apk",
-  "md5": "2c9a4e69fe498cc46438c7ebd388cdef",
-  "boyut": 116851820
+  "md5": "1ce28d406b616f4ec4185cbbcc5309da",
+  "boyut": 117814380
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
