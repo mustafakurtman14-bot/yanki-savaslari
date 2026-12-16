@@ -1,13 +1,13 @@
 {
- "surum": 195,
- "ad": "Beta 1, sürüm 195 (geliştirici denemesi)",
- "notlar": "Katlar arası görüş ve atış: alışveriş merkezinde galeriden avluya, otelde merdiven boşluğundan görüp ateş edebilirsin; botlar da. Galerinin gerisinde döşeme araya girer.",
+ "surum": 196,
+ "ad": "Beta 1, sürüm 196 (geliştirici denemesi)",
+ "notlar": "Başka kattaki düşmanın radar bibi düzeldi; galeriden görülen alttaki sesler açık ve doğru yönden gelir; sesin boğukluğu yumuşak geçer.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "782fbc6f83564874d682ee37db082aa0",
-   "boyut": 43939840
+   "md5": "d319367bf7f7566e6ce1b4a8469487f9",
+   "boyut": 43942912
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s195/YankiSavaslari.apk",
-  "md5": "d39237857aaea2c741a311ee98a1332f",
-  "boyut": 117830764
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s196/YankiSavaslari.apk",
+  "md5": "8b4f2d4259e7e5bcd071aef0b48c8750",
+  "boyut": 117838956
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
