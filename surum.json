@@ -1,13 +1,13 @@
 {
- "surum": 207,
- "ad": "Beta 1, sürüm 207",
- "notlar": "Maç sonları yenilendi: maç bitince sonuçları satır satır dinlersin (isabet, hasar, elmas dökümü, skor, rekorlar). Match results can now be heard line by line.",
+ "surum": 208,
+ "ad": "Beta 1, sürüm 208",
+ "notlar": "El bombası, İHA ve SİHA sesleri artık gerçek kayıtlar. Grenade and drone sounds are now real recordings.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "2c7d51d676e7c0ef35d7367794bbc006",
-   "boyut": 60611072
+   "md5": "2489342b96eccb545b82e650a22f0d69",
+   "boyut": 63377920
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s207/YankiSavaslari.apk",
-  "md5": "9187c34713f698c6c2f436213b5f4971",
-  "boyut": 121620931
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s208/YankiSavaslari.apk",
+  "md5": "4f626b25dd1a30a495baef13acad6c03",
+  "boyut": 122207015
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
