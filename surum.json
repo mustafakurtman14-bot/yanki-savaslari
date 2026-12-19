@@ -1,13 +1,13 @@
 {
- "surum": 202,
- "ad": "Beta 1, sürüm 202 (geliştirici denemesi)",
- "notlar": "Ayak sesleri artık gerçek kayıtlar: beton, taş, metal, toprak, çakıl, ahşap (hafif gıcırtıyla), kar, yaprak, çamur ve su; ayrı koşu sesleri.",
+ "surum": 203,
+ "ad": "Beta 1, sürüm 203",
+ "notlar": "Büyük ses güncellemesi: sesler kulaklıkta kendi yönünden gelir, önü arkadan ve yukarıyı aşağıdan ayırmak kolaylaştı; oda sesi, üst üste katlar, yeni Eski Otel, otelin ve bütün ayak seslerinin gerçek kayıtları. Big sound update: clearer 3D direction, room sound, stacked floors, new Old Hotel, real recorded footsteps.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "fe8b66e731b2991492d3b9e12c672c42",
-   "boyut": 58971648
+   "md5": "30979fe7b1210954a5ba2b3115e2477c",
+   "boyut": 58977792
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s202/YankiSavaslari.apk",
-  "md5": "d2123b9e30f5d14de5b22bec9fe8f4f0",
-  "boyut": 121155938
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s203/YankiSavaslari.apk",
+  "md5": "932b477cd4a59fd43092a083936a62c7",
+  "boyut": 121160034
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
