@@ -1,13 +1,13 @@
 {
- "surum": 199,
- "ad": "Beta 1, sürüm 199 (geliştirici denemesi)",
- "notlar": "Yeni Eski Otel: her katta koridor kuzeye uzanır, solunda dört oda, sonunda sağda yukarı, solda aşağı merdiven. Bodrum kapısı binanın güneybatı köşesinde. Yürüme yardımı artık bütün kapılarda ve merdivenlerde çalışır.",
+ "surum": 200,
+ "ad": "Beta 1, sürüm 200 (geliştirici denemesi)",
+ "notlar": "Rehine Kurtarma maçında bilgisayarda F1 Eski Otel keşif moduna geçer: düşman ve süre yok, harita serbestçe gezilir. Yeniden F1 maça döner.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "4b001f0dfed1248fd090e260842cf272",
-   "boyut": 44047872
+   "md5": "16e6dec40af96a017980a6ad25b058e6",
+   "boyut": 44053504
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s199/YankiSavaslari.apk",
-  "md5": "0acc5f3904208bc1c8e578c6c6d32f99",
-  "boyut": 117957740
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s200/YankiSavaslari.apk",
+  "md5": "922296ea8ed152a82242a2e647dde8db",
+  "boyut": 117961836
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
