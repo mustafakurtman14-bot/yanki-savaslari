@@ -1,13 +1,13 @@
 {
- "surum": 206,
- "ad": "Beta 1, sürüm 206",
- "notlar": "Yankı Arenası'nda ve ana menüde Tab tuşu iki sekme arasında geçer: oyun modları ayrı, üretim ve hesap ayrı. Echo Arena and the main menu now have two tabs.",
+ "surum": 207,
+ "ad": "Beta 1, sürüm 207",
+ "notlar": "Maç sonları yenilendi: maç bitince sonuçları satır satır dinlersin (isabet, hasar, elmas dökümü, skor, rekorlar). Match results can now be heard line by line.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "183020a069c96ffdf1f3213090b5d2fd",
-   "boyut": 60552192
+   "md5": "2c7d51d676e7c0ef35d7367794bbc006",
+   "boyut": 60611072
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s206/YankiSavaslari.apk",
-  "md5": "039a4d91ff4780fac6e11739d2a800b0",
-  "boyut": 121547203
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s207/YankiSavaslari.apk",
+  "md5": "9187c34713f698c6c2f436213b5f4971",
+  "boyut": 121620931
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
