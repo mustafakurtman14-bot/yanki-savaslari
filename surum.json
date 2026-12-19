@@ -1,13 +1,13 @@
 {
- "surum": 209,
- "ad": "Beta 1, sürüm 209",
- "notlar": "El bombasının pimini çekerken artık pimin ince çekilme sesi duyulur. Pulling the grenade pin now makes a real pin sound.",
+ "surum": 210,
+ "ad": "Beta 1, sürüm 210",
+ "notlar": "Yankı Arenası'nda silah ve parça yükseltmek artık on kat daha fazla malzeme ister. Weapon upgrades in Echo Arena now cost ten times more materials.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "7441a99c26135a802ee3df98fd22011d",
-   "boyut": 63417856
+   "md5": "014c8a41a326daff0c32fb1ba4cda4e0",
+   "boyut": 63419904
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s209/YankiSavaslari.apk",
-  "md5": "dba48a8aff8c5f4cde3f015176250b78",
-  "boyut": 122215280
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s210/YankiSavaslari.apk",
+  "md5": "4482ab5a2fdc972efa11db83f5d07427",
+  "boyut": 122219376
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
