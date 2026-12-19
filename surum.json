@@ -1,13 +1,13 @@
 {
- "surum": 198,
- "ad": "Beta 1, sürüm 198",
- "notlar": "Çeviri güncellemesi: İngilizce ve İspanyolca oynayanlar için Yankı Arenası'nın atölyesi, mağazası, Rıza Usta, ustalık ve unvanlar artık kendi dillerinde. Translation update: the Echo Arena menus are now in English and Spanish.",
+ "surum": 203,
+ "ad": "Beta 1, sürüm 203",
+ "notlar": "Büyük ses güncellemesi: sesler kulaklıkta kendi yönünden gelir, önü arkadan ve yukarıyı aşağıdan ayırmak kolaylaştı; oda sesi, üst üste katlar, yeni Eski Otel, otelin ve bütün ayak seslerinin gerçek kayıtları. Big sound update: clearer 3D direction, room sound, stacked floors, new Old Hotel, real recorded footsteps.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "752b57b535252df21e5d630d2e6d7473",
-   "boyut": 41812480
+   "md5": "30979fe7b1210954a5ba2b3115e2477c",
+   "boyut": 58977792
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s198/YankiSavaslari.apk",
-  "md5": "af1785ebc9caa31c6c8884bcb0e1594a",
-  "boyut": 114123884
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s203/YankiSavaslari.apk",
+  "md5": "932b477cd4a59fd43092a083936a62c7",
+  "boyut": 121160034
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
