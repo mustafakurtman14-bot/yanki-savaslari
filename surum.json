@@ -1,13 +1,13 @@
 {
- "surum": 205,
- "ad": "Beta 1, sürüm 205",
- "notlar": "Vurma sesleri artık gerçek kayıtlar: mermi isabeti, vurulma, duvara ve zemine çarpma, sekme, yanından geçen mermi, bıçak, yumruk ve yere yığılma. Hit sounds are now real recordings.",
+ "surum": 206,
+ "ad": "Beta 1, sürüm 206",
+ "notlar": "Yankı Arenası'nda ve ana menüde Tab tuşu iki sekme arasında geçer: oyun modları ayrı, üretim ve hesap ayrı. Echo Arena and the main menu now have two tabs.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "cb7407bc371c1189297ea68cf5694341",
-   "boyut": 60546048
+   "md5": "183020a069c96ffdf1f3213090b5d2fd",
+   "boyut": 60552192
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s205/YankiSavaslari.apk",
-  "md5": "e08b2c1002e2e7be9bc6c707b58aa1f3",
-  "boyut": 121534915
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s206/YankiSavaslari.apk",
+  "md5": "039a4d91ff4780fac6e11739d2a800b0",
+  "boyut": 121547203
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
