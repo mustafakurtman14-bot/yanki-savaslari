@@ -1,13 +1,13 @@
 {
- "surum": 200,
- "ad": "Beta 1, sürüm 200 (geliştirici denemesi)",
- "notlar": "Rehine Kurtarma maçında bilgisayarda F1 Eski Otel keşif moduna geçer: düşman ve süre yok, harita serbestçe gezilir. Yeniden F1 maça döner.",
+ "surum": 201,
+ "ad": "Beta 1, sürüm 201 (geliştirici denemesi)",
+ "notlar": "Eski Otel'in sesleri artık gerçek kayıtlar: koridor ve merdiven havası, saat, buzdolabı, kazan, radyo, sokak, rüzgâr, kapılar, halıda ve merdivende ayak sesleri, rehinenin ağlaması.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "16e6dec40af96a017980a6ad25b058e6",
-   "boyut": 44053504
+   "md5": "122c49cd8d571ad92552ce6c40e1cb5a",
+   "boyut": 55284736
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s200/YankiSavaslari.apk",
-  "md5": "922296ea8ed152a82242a2e647dde8db",
-  "boyut": 117961836
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s201/YankiSavaslari.apk",
+  "md5": "78d4f20ea2257ca6620303619d7d74f4",
+  "boyut": 120336446
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
