@@ -1,13 +1,13 @@
 {
- "surum": 201,
- "ad": "Beta 1, sürüm 201 (geliştirici denemesi)",
- "notlar": "Eski Otel'in sesleri artık gerçek kayıtlar: koridor ve merdiven havası, saat, buzdolabı, kazan, radyo, sokak, rüzgâr, kapılar, halıda ve merdivende ayak sesleri, rehinenin ağlaması.",
+ "surum": 202,
+ "ad": "Beta 1, sürüm 202 (geliştirici denemesi)",
+ "notlar": "Ayak sesleri artık gerçek kayıtlar: beton, taş, metal, toprak, çakıl, ahşap (hafif gıcırtıyla), kar, yaprak, çamur ve su; ayrı koşu sesleri.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "122c49cd8d571ad92552ce6c40e1cb5a",
-   "boyut": 55284736
+   "md5": "fe8b66e731b2991492d3b9e12c672c42",
+   "boyut": 58971648
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s201/YankiSavaslari.apk",
-  "md5": "78d4f20ea2257ca6620303619d7d74f4",
-  "boyut": 120336446
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s202/YankiSavaslari.apk",
+  "md5": "d2123b9e30f5d14de5b22bec9fe8f4f0",
+  "boyut": 121155938
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
