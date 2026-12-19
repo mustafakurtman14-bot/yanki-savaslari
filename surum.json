@@ -1,13 +1,13 @@
 {
- "surum": 197,
- "ad": "Beta 1, sürüm 197 (geliştirici denemesi)",
- "notlar": "Alt kattaki sesler aşağıdan, üst kattakiler yukarıdan daha belirgin gelir. Yeni ayar: Yukarı ve aşağı vurgusu. Ses deneme odasında yukarı ve aşağı tahmin oyunu.",
+ "surum": 199,
+ "ad": "Beta 1, sürüm 199 (geliştirici denemesi)",
+ "notlar": "Yeni Eski Otel: her katta koridor kuzeye uzanır, solunda dört oda, sonunda sağda yukarı, solda aşağı merdiven. Bodrum kapısı binanın güneybatı köşesinde. Yürüme yardımı artık bütün kapılarda ve merdivenlerde çalışır.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "aadd82a879757348d93c97d4bf938459",
-   "boyut": 43959808
+   "md5": "4b001f0dfed1248fd090e260842cf272",
+   "boyut": 44047872
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s197/YankiSavaslari.apk",
-  "md5": "fdf28b41acbd2381d79377d0d0bae0ad",
-  "boyut": 117859436
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s199/YankiSavaslari.apk",
+  "md5": "0acc5f3904208bc1c8e578c6c6d32f99",
+  "boyut": 117957740
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
