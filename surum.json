@@ -1,13 +1,13 @@
 {
  "surum": 205,
  "ad": "Beta 1, sürüm 205",
- "notlar": "Vurma sesleri artık gerçek kayıtlar: mermi isabeti, vurulma, duvara ve zemine çarpma, sekme, yanından geçen mermi, bıçak, yumruk ve yere yığılma.",
+ "notlar": "Vurma sesleri artık gerçek kayıtlar: mermi isabeti, vurulma, duvara ve zemine çarpma, sekme, yanından geçen mermi, bıçak, yumruk ve yere yığılma. Hit sounds are now real recordings.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "d48fccb774265307370172febcce1cc0",
-   "boyut": 58978304
+   "md5": "cb7407bc371c1189297ea68cf5694341",
+   "boyut": 60546048
   },
   {
    "dosya": "telsiz.dat",
@@ -130,7 +130,5 @@
   "md5": "e08b2c1002e2e7be9bc6c707b58aa1f3",
   "boyut": 121534915
  },
- "sunucu": "https://135-126-86-131.sslip.io",
- "md5": "cb7407bc371c1189297ea68cf5694341",
- "boyut": 60546048
+ "sunucu": "https://135-126-86-131.sslip.io"
 }
