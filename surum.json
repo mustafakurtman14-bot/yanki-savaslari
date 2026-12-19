@@ -1,13 +1,13 @@
 {
- "surum": 203,
- "ad": "Beta 1, sürüm 203",
- "notlar": "Büyük ses güncellemesi: sesler kulaklıkta kendi yönünden gelir, önü arkadan ve yukarıyı aşağıdan ayırmak kolaylaştı; oda sesi, üst üste katlar, yeni Eski Otel, otelin ve bütün ayak seslerinin gerçek kayıtları. Big sound update: clearer 3D direction, room sound, stacked floors, new Old Hotel, real recorded footsteps.",
+ "surum": 204,
+ "ad": "Beta 1, sürüm 204",
+ "notlar": "Oyun parasının adı artık Elmas; ana menüde Elmas satırına gelince kaç elmasın olduğunu duyarsın. Game money is now called Diamonds; the main menu row tells you how many you have.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "30979fe7b1210954a5ba2b3115e2477c",
-   "boyut": 58977792
+   "md5": "d48fccb774265307370172febcce1cc0",
+   "boyut": 58978304
   },
   {
    "dosya": "telsiz.dat",
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s203/YankiSavaslari.apk",
-  "md5": "932b477cd4a59fd43092a083936a62c7",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s204/YankiSavaslari.apk",
+  "md5": "4c7ec3a6285beed6eec14d95aa5706fe",
   "boyut": 121160034
  },
  "sunucu": "https://135-126-86-131.sslip.io"
