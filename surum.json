@@ -1,13 +1,13 @@
 {
- "surum": 214,
- "ad": "Beta 1, sürüm 214",
- "notlar": "Küçük düzeltme: maç sonunda madalya sesi üst üste binmiyor. Small fix: the medal sound no longer stacks at the end of a match. Pequeño arreglo: el sonido de la medalla ya no se superpone. Kleine Korrektur: Der Medaillenklang überlagert sich nicht mehr.",
+ "surum": 215,
+ "ad": "Beta 1, sürüm 215",
+ "notlar": "Maç sonunda zafer sesi artık bir kez ve temiz çalıyor. The victory sound now plays once at the end of a match. El sonido de victoria ahora suena una sola vez. Der Siegesklang spielt jetzt nur einmal.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "ac9bd930531cfcbce8c84555f6a4b646",
-   "boyut": 64187392
+   "md5": "3e672ced669a3e99575ecef0a7e4c4c8",
+   "boyut": 64188928
   },
   {
    "dosya": "telsiz.dat",
@@ -126,8 +126,8 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s214/YankiSavaslari.apk",
-  "md5": "746d72b0e9ce171055637fdc8427c524",
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s215/YankiSavaslari.apk",
+  "md5": "ef082a3182105d85a70165b95f36e12a",
   "boyut": 123018096
  },
  "sunucu": "https://135-126-86-131.sslip.io"
