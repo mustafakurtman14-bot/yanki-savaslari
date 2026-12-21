@@ -1,13 +1,13 @@
 {
- "surum": 210,
- "ad": "Beta 1, sürüm 210",
- "notlar": "Yankı Arenası'nda silah ve parça yükseltmek artık on kat daha fazla malzeme ister. Weapon upgrades in Echo Arena now cost ten times more materials.",
+ "surum": 211,
+ "ad": "Beta 1, sürüm 211",
+ "notlar": "Oyun artık Almanca da oynanabilir; Ayarlar'daki Dil satırından seçilir. The game can now be played in German. Das Spiel gibt es jetzt auch auf Deutsch: wähle es in den Einstellungen unter Sprache.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "014c8a41a326daff0c32fb1ba4cda4e0",
-   "boyut": 63419904
+   "md5": "971327afb5d8d08ec774223567eed2a7",
+   "boyut": 63239168
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s210/YankiSavaslari.apk",
-  "md5": "4482ab5a2fdc972efa11db83f5d07427",
-  "boyut": 122219376
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s211/YankiSavaslari.apk",
+  "md5": "44b1fbb674e851f1f705abafa0601d56",
+  "boyut": 122026864
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
