@@ -1,13 +1,13 @@
 {
- "surum": 213,
- "ad": "Beta 1, sürüm 213",
- "notlar": "Küçük düzeltmeler: tren ve madalya sesleri, koşu sesleri, çeviriler. Small fixes: sounds and translations. Pequeños arreglos: sonidos y traducciones. Kleine Korrekturen: Klänge und Übersetzungen.",
+ "surum": 214,
+ "ad": "Beta 1, sürüm 214",
+ "notlar": "Küçük düzeltme: maç sonunda madalya sesi üst üste binmiyor. Small fix: the medal sound no longer stacks at the end of a match. Pequeño arreglo: el sonido de la medalla ya no se superpone. Kleine Korrektur: Der Medaillenklang überlagert sich nicht mehr.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "ff5e22bbd132a2ad44989178198a886d",
-   "boyut": 64179200
+   "md5": "ac9bd930531cfcbce8c84555f6a4b646",
+   "boyut": 64187392
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s213/YankiSavaslari.apk",
-  "md5": "302023e8a3c16c864398e4b1a347e1b6",
-  "boyut": 123009904
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s214/YankiSavaslari.apk",
+  "md5": "746d72b0e9ce171055637fdc8427c524",
+  "boyut": 123018096
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
