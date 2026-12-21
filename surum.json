@@ -1,13 +1,13 @@
 {
- "surum": 212,
- "ad": "Beta 1, sürüm 212",
- "notlar": "Almanca çeviri gözden geçirildi. German translation reviewed. Deutsche Übersetzung überarbeitet: wähle Deutsch in den Einstellungen unter Sprache.",
+ "surum": 213,
+ "ad": "Beta 1, sürüm 213",
+ "notlar": "Küçük düzeltmeler: tren ve madalya sesleri, koşu sesleri, çeviriler. Small fixes: sounds and translations. Pequeños arreglos: sonidos y traducciones. Kleine Korrekturen: Klänge und Übersetzungen.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "71cca6c38593f61c902f3021b14cb246",
-   "boyut": 63241728
+   "md5": "ff5e22bbd132a2ad44989178198a886d",
+   "boyut": 64179200
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s212/YankiSavaslari.apk",
-  "md5": "e56dea040ac474f52489bc8015d12388",
-  "boyut": 122030960
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s213/YankiSavaslari.apk",
+  "md5": "302023e8a3c16c864398e4b1a347e1b6",
+  "boyut": 123009904
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
