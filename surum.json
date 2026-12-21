@@ -1,13 +1,13 @@
 {
- "surum": 211,
- "ad": "Beta 1, sürüm 211",
- "notlar": "Oyun artık Almanca da oynanabilir; Ayarlar'daki Dil satırından seçilir. The game can now be played in German. Das Spiel gibt es jetzt auch auf Deutsch: wähle es in den Einstellungen unter Sprache.",
+ "surum": 212,
+ "ad": "Beta 1, sürüm 212",
+ "notlar": "Almanca çeviri gözden geçirildi. German translation reviewed. Deutsche Übersetzung überarbeitet: wähle Deutsch in den Einstellungen unter Sprache.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "971327afb5d8d08ec774223567eed2a7",
-   "boyut": 63239168
+   "md5": "71cca6c38593f61c902f3021b14cb246",
+   "boyut": 63241728
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s211/YankiSavaslari.apk",
-  "md5": "44b1fbb674e851f1f705abafa0601d56",
-  "boyut": 122026864
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s212/YankiSavaslari.apk",
+  "md5": "e56dea040ac474f52489bc8015d12388",
+  "boyut": 122030960
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
