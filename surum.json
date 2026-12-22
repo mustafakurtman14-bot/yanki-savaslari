@@ -1,13 +1,13 @@
 {
- "surum": 215,
- "ad": "Beta 1, sürüm 215",
- "notlar": "Maç sonunda zafer sesi artık bir kez ve temiz çalıyor. The victory sound now plays once at the end of a match. El sonido de victoria ahora suena una sola vez. Der Siegesklang spielt jetzt nur einmal.",
+ "surum": 216,
+ "ad": "Beta 1, sürüm 216",
+ "notlar": "Çeviri güncellemesi: İngilizce, İspanyolca ve Almanca oynayanlar için maç sonu ipucu, sezon ödül yolu, ustalık ödülleri ve hikâyedeki yolculuk cümleleri artık doğru okunuyor. Translation update for English, Spanish and German.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "3e672ced669a3e99575ecef0a7e4c4c8",
-   "boyut": 64188928
+   "md5": "bb75d7995a4988e690800619658992b3",
+   "boyut": 63266304
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s215/YankiSavaslari.apk",
-  "md5": "ef082a3182105d85a70165b95f36e12a",
-  "boyut": 123018096
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s216/YankiSavaslari.apk",
+  "md5": "2c93e9d30ada2d0e0e14fd7b2b304c27",
+  "boyut": 122055536
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
