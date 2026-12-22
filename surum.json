@@ -1,13 +1,13 @@
 {
- "surum": 216,
- "ad": "Beta 1, sürüm 216",
- "notlar": "Çeviri güncellemesi: İngilizce, İspanyolca ve Almanca oynayanlar için maç sonu ipucu, sezon ödül yolu, ustalık ödülleri ve hikâyedeki yolculuk cümleleri artık doğru okunuyor. Translation update for English, Spanish and German.",
+ "surum": 217,
+ "ad": "Beta 1, sürüm 217",
+ "notlar": "Yankı Arenası'nda silah ve parça yükseltme bedelleri artık seviyeyle artıyor: ilk yükseltmeler eskisi gibi, yüksek seviyeler daha pahalı. Silahın 10. seviyeyi geçince maç sonunda daha çok silah parçası kazanırsın. Yükselttiğin seviyeler aynen duruyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "bb75d7995a4988e690800619658992b3",
-   "boyut": 63266304
+   "md5": "1dbf3bbc3d05cf590acafc3de41a7a78",
+   "boyut": 64217600
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s216/YankiSavaslari.apk",
-  "md5": "2c93e9d30ada2d0e0e14fd7b2b304c27",
-  "boyut": 122055536
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s217/YankiSavaslari.apk",
+  "md5": "20bc66cfc71abd00b0cf287d67a7d3d9",
+  "boyut": 123059056
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
