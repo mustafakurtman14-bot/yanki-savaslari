@@ -1,13 +1,13 @@
 {
- "surum": 217,
- "ad": "Beta 1, sürüm 217",
- "notlar": "Yankı Arenası'nda silah ve parça yükseltme bedelleri artık seviyeyle artıyor: ilk yükseltmeler eskisi gibi, yüksek seviyeler daha pahalı. Silahın 10. seviyeyi geçince maç sonunda daha çok silah parçası kazanırsın. Yükselttiğin seviyeler aynen duruyor.",
+ "surum": 218,
+ "ad": "Beta 1, sürüm 218",
+ "notlar": "Küçük düzeltmeler: Rütbe ve açılanlar bilgisi daha kısa, açılacak yetenekler ve seri ödülleri rütbe rütbe söyleniyor. İngilizce, İspanyolca ve Almancada kilitli yetenek ve seri ödülü listesi artık doğru okunuyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "1dbf3bbc3d05cf590acafc3de41a7a78",
-   "boyut": 64217600
+   "md5": "39495c053ac9f26853044622a074102d",
+   "boyut": 63277056
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s217/YankiSavaslari.apk",
-  "md5": "20bc66cfc71abd00b0cf287d67a7d3d9",
-  "boyut": 123059056
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s218/YankiSavaslari.apk",
+  "md5": "f1d033edb0528d0b1fe5ec2d522204d6",
+  "boyut": 122067824
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
