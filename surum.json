@@ -1,13 +1,13 @@
 {
- "surum": 218,
- "ad": "Beta 1, sürüm 218",
- "notlar": "Küçük düzeltmeler: Rütbe ve açılanlar bilgisi daha kısa, açılacak yetenekler ve seri ödülleri rütbe rütbe söyleniyor. İngilizce, İspanyolca ve Almancada kilitli yetenek ve seri ödülü listesi artık doğru okunuyor.",
+ "surum": 219,
+ "ad": "Beta 1, sürüm 219",
+ "notlar": "Yankı Arenası'nda silah düzeltmeleri: seri atıştan sonra yarım saniye ara verince sıradaki mermi yeniden tam isabetli. Roketatar artık atölyenin deneme alanında denenebiliyor, özel parçaları çalışıyor ve roketle öldürmek ustalık puanı veriyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "39495c053ac9f26853044622a074102d",
-   "boyut": 63277056
+   "md5": "b25eec77c59873fae50a07e768ddab50",
+   "boyut": 63282176
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s218/YankiSavaslari.apk",
-  "md5": "f1d033edb0528d0b1fe5ec2d522204d6",
-  "boyut": 122067824
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s219/YankiSavaslari.apk",
+  "md5": "c505a40e27a6d9f79f83655a7740c9f7",
+  "boyut": 122076016
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
