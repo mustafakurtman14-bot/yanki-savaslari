@@ -1,13 +1,13 @@
 {
- "surum": 219,
- "ad": "Beta 1, sürüm 219",
- "notlar": "Yankı Arenası'nda silah düzeltmeleri: seri atıştan sonra yarım saniye ara verince sıradaki mermi yeniden tam isabetli. Roketatar artık atölyenin deneme alanında denenebiliyor, özel parçaları çalışıyor ve roketle öldürmek ustalık puanı veriyor.",
+ "surum": 220,
+ "ad": "Beta 1, sürüm 220",
+ "notlar": "Yankı Arenası'nda silahını her yükselttiğinde hasarı da gerçekten artıyor. Önceden az vuran silahlarda çoğu yükseltme mermiyi güçlendirmiyordu.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "b25eec77c59873fae50a07e768ddab50",
-   "boyut": 63282176
+   "md5": "698edb26bbdb9e6aede02d27b67219c4",
+   "boyut": 63288320
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s219/YankiSavaslari.apk",
-  "md5": "c505a40e27a6d9f79f83655a7740c9f7",
-  "boyut": 122076016
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s220/YankiSavaslari.apk",
+  "md5": "d48e996fd1bc35478af3c0a655b27c3c",
+  "boyut": 122084208
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
