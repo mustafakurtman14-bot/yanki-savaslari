@@ -1,13 +1,13 @@
 {
- "surum": 227,
- "ad": "Beta 1, sürüm 227",
- "notlar": "Yağmurlu limanın sesleri yenilendi, hepsi gerçek kayıt: yağmur seni her yandan sarıyor, konteynerlerin sacına vuruyor; gök gürültüsü, sis düdüğü, martılar, dalgalar, çan ve geminin motoru duyuluyor.",
+ "surum": 228,
+ "ad": "Beta 1, sürüm 228",
+ "notlar": "Sekiz yön vadisinin sesleri yenilendi, hepsi gerçek kayıt: rüzgâr seni her yandan sarıyor; şelale, fabrika, orman kuşları, kurbağalar, köyün çanı, ağaçkakan, koyun çanları, yağmur ve gök gürültüsü artık gerçek.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "30e86cac95e21b527d4000ae7ba6205a",
-   "boyut": 83294720
+   "md5": "c76b91adb5dcc903ed57b1a38ce5421a",
+   "boyut": 87078912
   },
   {
    "dosya": "telsiz.dat",
