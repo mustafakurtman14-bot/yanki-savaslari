@@ -1,13 +1,13 @@
 {
- "surum": 221,
- "ad": "Beta 1, sürüm 221",
- "notlar": "Terk Edilmiş Alışveriş Merkezi'nin üç katı artık gerçekten üst üste. Merdivenler baştan sona yürünüyor, galeriden atılan bomba avluya düşüyor.",
+ "surum": 222,
+ "ad": "Beta 1, sürüm 222",
+ "notlar": "Oyunun kodu baştan düzenlendi, oynanış aynı. Enfekte'de kendi bombanla ölünce oyunun kapanması ve hikâyede kayıt noktasından devam edince hedef atlanması düzeldi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "caa5fae4a56cf6eb9dd08ddc83949d5f",
-   "boyut": 64198656
+   "md5": "a972d46a992907a24b4fe1f1eb1e112f",
+   "boyut": 63962112
   },
   {
    "dosya": "telsiz.dat",
