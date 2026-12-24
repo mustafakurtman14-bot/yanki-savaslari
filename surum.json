@@ -1,13 +1,13 @@
 {
- "surum": 225,
- "ad": "Beta 1, sürüm 225",
- "notlar": "Çöl kasabasının sesleri yenilendi, hepsi gerçek kayıt: rüzgâr seni her yandan sarıyor, kum savuran esinti, çarpan kepenkler, uzakta köpekler ve şahin duyuluyor.",
+ "surum": 226,
+ "ad": "Beta 1, sürüm 226",
+ "notlar": "Karlı dağ üssünün sesleri yenilendi, hepsi gerçek kayıt: dağın rüzgârı seni her yandan sarıyor, çatıdan kayan kar, buz sarkıtı, çatlayan göl, kuzgun ve bayrak direğine vuran ip duyuluyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "8e56b74fe9c1a0830602c05fe0e2be49",
-   "boyut": 75999232
+   "md5": "58435dccdd0df7ed38c4ba69a3afc881",
+   "boyut": 78800384
   },
   {
    "dosya": "telsiz.dat",
