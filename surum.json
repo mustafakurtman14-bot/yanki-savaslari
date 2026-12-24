@@ -1,13 +1,13 @@
 {
- "surum": 220,
- "ad": "Beta 1, sürüm 220",
- "notlar": "Yankı Arenası'nda silahını her yükselttiğinde hasarı da gerçekten artıyor. Önceden az vuran silahlarda çoğu yükseltme mermiyi güçlendirmiyordu.",
+ "surum": 224,
+ "ad": "Beta 1, sürüm 224",
+ "notlar": "Terk edilmiş metro istasyonunun sesleri yenilendi, hepsi gerçek kayıt. Tünelin uğultusu seni her yandan sarıyor; uzaktan geçen tren, dökülen moloz, fareler ve çarpan kapı duyuluyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "698edb26bbdb9e6aede02d27b67219c4",
-   "boyut": 63288320
+   "md5": "9670732543448ddf95c1dd4e9da94bd8",
+   "boyut": 73256448
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s220/YankiSavaslari.apk",
-  "md5": "d48e996fd1bc35478af3c0a655b27c3c",
-  "boyut": 122084208
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s224/YankiSavaslari.apk",
+  "md5": "3b25e9b28b79d316b95fa8b563564026",
+  "boyut": 124870501
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
