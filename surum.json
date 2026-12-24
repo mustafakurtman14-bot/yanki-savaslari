@@ -1,13 +1,13 @@
 {
- "surum": 222,
- "ad": "Beta 1, sürüm 222",
- "notlar": "Oyunun kodu baştan düzenlendi, oynanış aynı. Enfekte'de kendi bombanla ölünce oyunun kapanması ve hikâyede kayıt noktasından devam edince hedef atlanması düzeldi.",
+ "surum": 223,
+ "ad": "Beta 1, sürüm 223",
+ "notlar": "Terk edilmiş metro istasyonunun sesleri yenilendi: tünelin uğultusu seni her yandan sarıyor, uzaktan tren, moloz, fareler ve çarpan kapı duyuluyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "a972d46a992907a24b4fe1f1eb1e112f",
-   "boyut": 63962112
+   "md5": "0df25721f801e3ba67b937250fdbbfc0",
+   "boyut": 72984576
   },
   {
    "dosya": "telsiz.dat",
