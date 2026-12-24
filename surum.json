@@ -1,13 +1,13 @@
 {
- "surum": 228,
- "ad": "Beta 1, sürüm 228",
- "notlar": "Sekiz yön vadisinin sesleri yenilendi, hepsi gerçek kayıt: rüzgâr seni her yandan sarıyor; şelale, fabrika, orman kuşları, kurbağalar, köyün çanı, ağaçkakan, koyun çanları, yağmur ve gök gürültüsü artık gerçek.",
+ "surum": 229,
+ "ad": "Beta 1, sürüm 229",
+ "notlar": "Hikâyedeki şehrin sesleri yenilendi, hepsi gerçek kayıt: boş caddede rüzgâr, yanan araba, çeşme, cızırtılı radyo, güvercinler, dökülen cam; uzakta siren, araba alarmı ve patlamalar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "c76b91adb5dcc903ed57b1a38ce5421a",
-   "boyut": 87078912
+   "md5": "3defe00160b0e49a97a800e3a36e7ba6",
+   "boyut": 90075136
   },
   {
    "dosya": "telsiz.dat",
