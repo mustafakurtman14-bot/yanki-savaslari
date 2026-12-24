@@ -1,13 +1,13 @@
 {
- "surum": 226,
- "ad": "Beta 1, sürüm 226",
- "notlar": "Karlı dağ üssünün sesleri yenilendi, hepsi gerçek kayıt: dağın rüzgârı seni her yandan sarıyor, çatıdan kayan kar, buz sarkıtı, çatlayan göl, kuzgun ve bayrak direğine vuran ip duyuluyor.",
+ "surum": 227,
+ "ad": "Beta 1, sürüm 227",
+ "notlar": "Yağmurlu limanın sesleri yenilendi, hepsi gerçek kayıt: yağmur seni her yandan sarıyor, konteynerlerin sacına vuruyor; gök gürültüsü, sis düdüğü, martılar, dalgalar, çan ve geminin motoru duyuluyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "58435dccdd0df7ed38c4ba69a3afc881",
-   "boyut": 78800384
+   "md5": "30e86cac95e21b527d4000ae7ba6205a",
+   "boyut": 83294720
   },
   {
    "dosya": "telsiz.dat",
