@@ -1,13 +1,13 @@
 {
- "surum": 220,
- "ad": "Beta 1, sürüm 220",
- "notlar": "Yankı Arenası'nda silahını her yükselttiğinde hasarı da gerçekten artıyor. Önceden az vuran silahlarda çoğu yükseltme mermiyi güçlendirmiyordu.",
+ "surum": 221,
+ "ad": "Beta 1, sürüm 221",
+ "notlar": "Terk Edilmiş Alışveriş Merkezi'nin üç katı artık gerçekten üst üste. Merdivenler baştan sona yürünüyor, galeriden atılan bomba avluya düşüyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "698edb26bbdb9e6aede02d27b67219c4",
-   "boyut": 63288320
+   "md5": "caa5fae4a56cf6eb9dd08ddc83949d5f",
+   "boyut": 64198656
   },
   {
    "dosya": "telsiz.dat",
