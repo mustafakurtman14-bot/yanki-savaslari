@@ -1,13 +1,13 @@
 {
- "surum": 232,
- "ad": "Beta 1, sürüm 232",
- "notlar": "Yenilik (geliştirici): oyundaki bütün haritaların ortam sesleri artık gerçek kayıt. Çatışma, Sezon 7, Yankı Arenası ve yeni hikâyenin haritaları yenilendi.",
+ "surum": 233,
+ "ad": "Beta 1, sürüm 233",
+ "notlar": "Bütün haritaların sesleri yenilendi, hepsi gerçek kayıt. Rüzgâr, yağmur ve bina uğultusu seni her yandan sarıyor; uzaktan tren, siren, martı ve kapanan kapılar duyuluyor. Yankı Arenası'nda alışveriş merkezinin üç katı artık gerçekten üst üste.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "0d61dd38321c28a25f7ed343b24b66e1",
-   "boyut": 102054912
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
+   "md5": "b98ad2e4ebd3e202d966efc660d532e1",
+   "boyut": 102058496
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s220/YankiSavaslari.apk",
-  "md5": "d48e996fd1bc35478af3c0a655b27c3c",
-  "boyut": 122084208
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s233/YankiSavaslari.apk",
+  "md5": "e9ee8e677af401fedfe51a6bb3c388ef",
+  "boyut": 148084629
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
