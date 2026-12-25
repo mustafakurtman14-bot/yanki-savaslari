@@ -1,13 +1,13 @@
 {
- "surum": 236,
- "ad": "Beta 1, sürüm 236",
- "notlar": "Yankı Arenası'nda yeni mod: Herkes Tek, 22 kişi, herkes herkese karşı. Tek başına 21 botla oyna ya da çevrimiçi katıl; boş yerlere botlar gelir, süren maça da girebilirsin. Sol tarafa çift dokununca en yakın rakibe dönersin. 25 vuruşa ilk ulaşan kazanır, ilk ona girenler ek elmas alır.",
+ "surum": 237,
+ "ad": "Beta 1, sürüm 237",
+ "notlar": "Yankı Arenası'nda yeni mod: Silah Merdiveni, 22 kişi, herkes herkese karşı. Her vuruşta sıradaki silaha geçersin, on dört silahın hepsiyle ilk vuran kazanır. Herkesin silahı eşit. Tek başına 21 botla oyna ya da çevrimiçi katıl; boş yerlere botlar gelir. Sol tarafa çift dokununca en yakın rakibe dönersin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "5a7ee0d87750dea7c84bdf971c29010b",
-   "boyut": 102242304
+   "md5": "a949c82ca2f24165478ebe0c82db8aa6",
+   "boyut": 102268928
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s236/YankiSavaslari.apk",
-  "md5": "843a3ef9514708213946f935aab9912b",
-  "boyut": 148424597
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s237/YankiSavaslari.apk",
+  "md5": "e696f0098068f613c3e3e3ad857812a6",
+  "boyut": 148445077
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
