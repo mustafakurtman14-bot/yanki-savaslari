@@ -1,13 +1,13 @@
 {
- "surum": 238,
- "ad": "Beta 1, sürüm 238",
- "notlar": "Yankı Arenası'nda yeni mod: Bomba Görevi, Demir Döküm Fabrikası'nda. İki takım sırayla saldırır ve savunur; bombayı kur ya da çöz, dört tur alan kazanır. Botlarla 2'ye 2'den 5'e 5'e oyna ya da çevrimiçi katıl; eksik yerlere botlar gelir. Sol tarafa çift dokununca hedefe dönersin.",
+ "surum": 239,
+ "ad": "Beta 1, sürüm 239",
+ "notlar": "Hata düzeltmeleri. Yağma, Son Kalan ve Yeniden İniş'te sandık ve satın alma noktalarının sesleri artık sırayla çalıyor. Sandık satın alma noktasından yakınsa önce sandık açılır, sözleşme tableti başka noktanın dibinde çıkmaz. Çevrimiçinde maçı yöneten oyuncu da lobide Son maçın sonuçları satırını görür. Yarı kırık zırh plakası yeni maça geçmez.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "7170876ab9669ba3feceb23420d275a7",
-   "boyut": 102326784
+   "md5": "4bc0f3641b82842ef02ad801085b3921",
+   "boyut": 102331392
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s238/YankiSavaslari.apk",
-  "md5": "a072052fbdefbbd44673e237ee4c68c6",
-  "boyut": 148510613
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s239/YankiSavaslari.apk",
+  "md5": "3b8f505bc76ced2aa7261b73b953db3c",
+  "boyut": 148514709
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
