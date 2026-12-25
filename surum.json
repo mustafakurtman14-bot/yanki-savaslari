@@ -1,13 +1,13 @@
 {
- "surum": 230,
- "ad": "Beta 1, sürüm 230",
- "notlar": "Eski Rafineri'nin sesleri yenilendi, hepsi gerçek kayıt: uğuldayan tanklar, koridorda buhar, pompa evi, tıkırdayan borular; uzakta petrol kuyusu, rüzgârda çarpan sac ve kargalar.",
+ "surum": 232,
+ "ad": "Beta 1, sürüm 232",
+ "notlar": "Yenilik (geliştirici): oyundaki bütün haritaların ortam sesleri artık gerçek kayıt. Çatışma, Sezon 7, Yankı Arenası ve yeni hikâyenin haritaları yenilendi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "c35126dbce1202663dc8c26bfcd27d31",
-   "boyut": 93232640
+   "md5": "0d61dd38321c28a25f7ed343b24b66e1",
+   "boyut": 102054912
   },
   {
    "dosya": "telsiz.dat",
