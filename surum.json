@@ -1,13 +1,13 @@
 {
- "surum": 233,
- "ad": "Beta 1, sürüm 233",
- "notlar": "Bütün haritaların sesleri yenilendi, hepsi gerçek kayıt. Rüzgâr, yağmur ve bina uğultusu seni her yandan sarıyor; uzaktan tren, siren, martı ve kapanan kapılar duyuluyor. Yankı Arenası'nda alışveriş merkezinin üç katı artık gerçekten üst üste.",
+ "surum": 234,
+ "ad": "Beta 1, sürüm 234",
+ "notlar": "Bölge Kontrolü yenilendi: uzaktaki bölgene düşman girince hemen haber veriliyor, sol tarafa çift dokununca en yakın alınacak bölgenin yoluna dönüyorsun, ele geçirme sesinden bölgeyi kimin aldığı anlaşılıyor. Çevrimiçinde katılan oyuncu da bölgeleri kendi sesleriyle duyuyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "b98ad2e4ebd3e202d966efc660d532e1",
-   "boyut": 102058496
+   "md5": "0ab8aa26b9b28b362719f921efaefc7b",
+   "boyut": 102071296
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s233/YankiSavaslari.apk",
-  "md5": "e9ee8e677af401fedfe51a6bb3c388ef",
-  "boyut": 148084629
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s234/YankiSavaslari.apk",
+  "md5": "828c083e36b184faebb03a35996a733f",
+  "boyut": 148232085
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
