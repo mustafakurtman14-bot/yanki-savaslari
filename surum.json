@@ -1,13 +1,13 @@
 {
- "surum": 234,
- "ad": "Beta 1, sürüm 234",
- "notlar": "Bölge Kontrolü yenilendi: uzaktaki bölgene düşman girince hemen haber veriliyor, sol tarafa çift dokununca en yakın alınacak bölgenin yoluna dönüyorsun, ele geçirme sesinden bölgeyi kimin aldığı anlaşılıyor. Çevrimiçinde katılan oyuncu da bölgeleri kendi sesleriyle duyuyor.",
+ "surum": 235,
+ "ad": "Beta 1, sürüm 235",
+ "notlar": "Geliştirici denemesi: Bölge Kontrolü baştan elden geçti. B seni en gerekli bölgeye çevirir ve yol sesini başlatır, bölgenin içi ve kenarı duyulur, içeri giren düşman sesinden bulunur, N kısaca durumu söyler. Bölgeler hep aynı yerde. Rahat tempo ayarı ve yeni eğitim kategorisi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "0ab8aa26b9b28b362719f921efaefc7b",
-   "boyut": 102071296
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "50e8195cb87bf2cedcf47f61d43cb6bc",
+   "boyut": 102163968
   },
   {
    "dosya": "telsiz.dat",
