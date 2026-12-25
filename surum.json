@@ -1,13 +1,13 @@
 {
- "surum": 235,
- "ad": "Beta 1, sürüm 235",
- "notlar": "Bölge Kontrolü baştan elden geçti: sol tarafa çift dokun, en gerekli bölgeye dönersin ve yol sesi seni oraya götürür. Bölgenin içi ve kenarı duyulur, içeri giren düşmanı sesinden bulursun. Bölgeler her haritada hep aynı yerde. Yeni ayar: rahat tempo. Eğitim'de yeni kategori: Bölge Kontrolü eğitimi.",
+ "surum": 236,
+ "ad": "Beta 1, sürüm 236",
+ "notlar": "Yankı Arenası'nda yeni mod: Herkes Tek, 22 kişi, herkes herkese karşı. Tek başına 21 botla oyna ya da çevrimiçi katıl; boş yerlere botlar gelir, süren maça da girebilirsin. Sol tarafa çift dokununca en yakın rakibe dönersin. 25 vuruşa ilk ulaşan kazanır, ilk ona girenler ek elmas alır.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "50e8195cb87bf2cedcf47f61d43cb6bc",
-   "boyut": 102163968
+   "md5": "5a7ee0d87750dea7c84bdf971c29010b",
+   "boyut": 102242304
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s235/YankiSavaslari.apk",
-  "md5": "5ac5db06cc0679fa68b7c676040125f5",
-  "boyut": 148334485
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s236/YankiSavaslari.apk",
+  "md5": "843a3ef9514708213946f935aab9912b",
+  "boyut": 148424597
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
