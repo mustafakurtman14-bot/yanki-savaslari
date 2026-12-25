@@ -1,13 +1,13 @@
 {
- "surum": 224,
- "ad": "Beta 1, sürüm 224",
- "notlar": "Terk edilmiş metro istasyonunun sesleri yenilendi, hepsi gerçek kayıt. Tünelin uğultusu seni her yandan sarıyor; uzaktan geçen tren, dökülen moloz, fareler ve çarpan kapı duyuluyor.",
+ "surum": 233,
+ "ad": "Beta 1, sürüm 233",
+ "notlar": "Bütün haritaların sesleri yenilendi, hepsi gerçek kayıt. Rüzgâr, yağmur ve bina uğultusu seni her yandan sarıyor; uzaktan tren, siren, martı ve kapanan kapılar duyuluyor. Yankı Arenası'nda alışveriş merkezinin üç katı artık gerçekten üst üste.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "9670732543448ddf95c1dd4e9da94bd8",
-   "boyut": 73256448
+   "md5": "b98ad2e4ebd3e202d966efc660d532e1",
+   "boyut": 102058496
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s224/YankiSavaslari.apk",
-  "md5": "3b25e9b28b79d316b95fa8b563564026",
-  "boyut": 124870501
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s233/YankiSavaslari.apk",
+  "md5": "e9ee8e677af401fedfe51a6bb3c388ef",
+  "boyut": 148084629
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
