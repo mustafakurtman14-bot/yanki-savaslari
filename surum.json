@@ -1,13 +1,13 @@
 {
- "surum": 239,
- "ad": "Beta 1, sürüm 239",
- "notlar": "Hata düzeltmeleri. Yağma, Son Kalan ve Yeniden İniş'te sandık ve satın alma noktalarının sesleri artık sırayla çalıyor. Sandık satın alma noktasından yakınsa önce sandık açılır, sözleşme tableti başka noktanın dibinde çıkmaz. Çevrimiçinde maçı yöneten oyuncu da lobide Son maçın sonuçları satırını görür. Yarı kırık zırh plakası yeni maça geçmez.",
+ "surum": 240,
+ "ad": "Beta 1, sürüm 240",
+ "notlar": "Deneme: Yankı Arenası'nda Bomba Görevi için Büyük Döküm Fabrikası. Bomba Görevi sayfasında Harita satırını sağ okla değiştir. Aynı düzen, daha geniş; kömür deposu, yükleme rampası ve iki yan geçit eklendi. Yalnızca botlarla.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "4bc0f3641b82842ef02ad801085b3921",
-   "boyut": 102331392
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "e9d43626363ba578db10c70d1a2fabe1",
+   "boyut": 102383104
   },
   {
    "dosya": "telsiz.dat",
