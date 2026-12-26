@@ -1,13 +1,13 @@
 {
- "surum": 241,
- "ad": "Beta 1, sürüm 241",
- "notlar": "Bomba Görevi'nde bomba artık tek hareketle kurulmuyor. Telefonda bomba sendeyken hedefin içinde sağ tarafta parmağını yukarı kaydır ve kurulana kadar dört saniye kaldırma; erken kaldırırsan yarıda kalır. Bombayı çözmek eskisi gibi. Demir Döküm Fabrikası'nda duyulmayan cam, korna ve şalter sesleri de düzeldi.",
+ "surum": 242,
+ "ad": "Beta 1, sürüm 242",
+ "notlar": "Bombayı çözmek ve Hücum'da bomba kurup çözmek de artık basılı tutarak. Telefonda bombanın ya da hedefin yanında sağ tarafta parmağını yukarı kaydır ve iş bitene kadar kaldırma; erken kaldırırsan yarıda kalır. Botlarla, çevrimiçinde ve eğitimde aynı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "e74c0e7b998c3876edb9dcae292d7d76",
-   "boyut": 102400512
+   "md5": "9266d704228d770ced30aa7eef917ba1",
+   "boyut": 102429184
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s241/YankiSavaslari.apk",
-  "md5": "fd7676cbfa7c93b2d5e736b20bda352c",
-  "boyut": 148453269
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s242/YankiSavaslari.apk",
+  "md5": "43ca13f4662938a00e9526b43d6c18ba",
+  "boyut": 148465557
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
