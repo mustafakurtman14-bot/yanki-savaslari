@@ -1,13 +1,13 @@
 {
- "surum": 250,
- "ad": "Beta 1, sürüm 250",
- "notlar": "Yankı Arenası'nda çevrimiçi oyunlara artık buluşma alanından girilir: herkesle konuşur, listeden oyununu seçersin. Çevrimiçi oynamak için bir kez Google ile giriş yaparsın; hikâye ve botlarla oyun girişsiz de oynanır. Seni rahatsız eden oyuncuyu yönetime bildirebilirsin.",
+ "surum": 251,
+ "ad": "Beta 1, sürüm 251",
+ "notlar": "Deneme sürümü: iki silah taşınan maçlarda 1 ana silah, 2 yan silah, 3 bıçak; bıçak elindeyken Boşluk ile vurursun. Kullanılmayan silah tuşları artık doğru söyleniyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "75b0fe423d6dce5bae1038358c59c0f2",
-   "boyut": 102579200
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "9e0996c7184f2b3e89d5a8449b670a81",
+   "boyut": 102604288
   },
   {
    "dosya": "telsiz.dat",
