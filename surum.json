@@ -1,13 +1,13 @@
 {
- "surum": 240,
- "ad": "Beta 1, sürüm 240",
- "notlar": "Deneme: Yankı Arenası'nda Bomba Görevi için Büyük Döküm Fabrikası. Bomba Görevi sayfasında Harita satırını sağ okla değiştir. Aynı düzen, daha geniş; kömür deposu, yükleme rampası ve iki yan geçit eklendi. Yalnızca botlarla.",
+ "surum": 241,
+ "ad": "Beta 1, sürüm 241",
+ "notlar": "Bomba Görevi'nde bomba artık tek hareketle kurulmuyor. Telefonda bomba sendeyken hedefin içinde sağ tarafta parmağını yukarı kaydır ve kurulana kadar dört saniye kaldırma; erken kaldırırsan yarıda kalır. Bombayı çözmek eskisi gibi. Demir Döküm Fabrikası'nda duyulmayan cam, korna ve şalter sesleri de düzeldi.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "e9d43626363ba578db10c70d1a2fabe1",
-   "boyut": 102383104
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
+   "md5": "e74c0e7b998c3876edb9dcae292d7d76",
+   "boyut": 102400512
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s239/YankiSavaslari.apk",
-  "md5": "3b8f505bc76ced2aa7261b73b953db3c",
-  "boyut": 148514709
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s241/YankiSavaslari.apk",
+  "md5": "fd7676cbfa7c93b2d5e736b20bda352c",
+  "boyut": 148453269
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
