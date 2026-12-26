@@ -1,13 +1,13 @@
 {
- "surum": 251,
- "ad": "Beta 1, sürüm 251",
- "notlar": "Deneme sürümü: iki silah taşınan maçlarda 1 ana silah, 2 yan silah, 3 bıçak; bıçak elindeyken Boşluk ile vurursun. Kullanılmayan silah tuşları artık doğru söyleniyor.",
+ "surum": 252,
+ "ad": "Beta 1, sürüm 252",
+ "notlar": "Deneme sürümü: buluşma alanında biri oda açınca herkes duyar, oda dolmadan ikinci oda açılmaz, oyuncular maçtan önce küçük bir bekleme salonunda bir dakika toplanır.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "9e0996c7184f2b3e89d5a8449b670a81",
-   "boyut": 102604288
+   "md5": "70ce7e010d3fff4a4aa9e47f98904f01",
+   "boyut": 102645248
   },
   {
    "dosya": "telsiz.dat",
