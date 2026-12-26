@@ -1,13 +1,13 @@
 {
- "surum": 249,
- "ad": "Beta 1, sürüm 249",
- "notlar": "Geliştirici denemesi: buluşma alanında susturma yalnızca yönetimde, oyuncular bildirir. Çevrimiçi oyunlarda Google ile giriş zorunlu.",
+ "surum": 250,
+ "ad": "Beta 1, sürüm 250",
+ "notlar": "Yankı Arenası'nda çevrimiçi oyunlara artık buluşma alanından girilir: herkesle konuşur, listeden oyununu seçersin. Çevrimiçi oynamak için bir kez Google ile giriş yaparsın; hikâye ve botlarla oyun girişsiz de oynanır. Seni rahatsız eden oyuncuyu yönetime bildirebilirsin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "396d5d45c1b549b3fb08aa37833faa5e",
-   "boyut": 102574080
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
+   "md5": "75b0fe423d6dce5bae1038358c59c0f2",
+   "boyut": 102579200
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s243/YankiSavaslari.apk",
-  "md5": "65512852b7b23867ca0b740f4ecbd84c",
-  "boyut": 148469653
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s250/YankiSavaslari.apk",
+  "md5": "fcb43ebc9ac1a44d7e3ef880912fbc97",
+  "boyut": 148653973
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
