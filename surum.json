@@ -1,13 +1,13 @@
 {
- "surum": 243,
- "ad": "Beta 1, sürüm 243",
- "notlar": "Bomba Görevi'nde düşman radarı artık yerleri baştan ele vermiyor: duvar arkasındaki düşman yalnızca 15 metreden yakındayken duyulur, tur başındaki geri sayımda radar susar. Gördüğün düşmanda eskisi gibi. Botlarla ve çevrimiçinde aynı.",
+ "surum": 244,
+ "ad": "Beta 1, sürüm 244",
+ "notlar": "Yankı Arenası'nda çevrimiçi oyunlara artık buluşma alanından girilir: Çevrimiçi satırıyla alana in, oradakilerle konuş, F7 ile oyunların listesini aç. Maç bitince alana dönersin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "e2b25e3e06e41da28f49b96592f30e21",
-   "boyut": 102433792
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "b8479d1df0b3452e3098f3b159408b40",
+   "boyut": 102490624
   },
   {
    "dosya": "telsiz.dat",
