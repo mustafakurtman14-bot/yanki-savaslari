@@ -1,13 +1,13 @@
 {
- "surum": 248,
- "ad": "Beta 1, sürüm 248",
- "notlar": "Geliştirici denemesi: çevrimiçi oyunlarda Google ile giriş zorunlu, oyun açılınca giriş ekranı gelir. Hikâye ve botlarla oyun girişsiz oynanır.",
+ "surum": 249,
+ "ad": "Beta 1, sürüm 249",
+ "notlar": "Geliştirici denemesi: buluşma alanında susturma yalnızca yönetimde, oyuncular bildirir. Çevrimiçi oyunlarda Google ile giriş zorunlu.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "320309ad2da1cbbc4b731844b6010f66",
-   "boyut": 102572032
+   "md5": "396d5d45c1b549b3fb08aa37833faa5e",
+   "boyut": 102574080
   },
   {
    "dosya": "telsiz.dat",
