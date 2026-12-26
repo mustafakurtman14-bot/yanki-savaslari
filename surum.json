@@ -1,13 +1,13 @@
 {
- "surum": 246,
- "ad": "Beta 1, sürüm 246",
- "notlar": "Buluşma alanında Google ile giriş hazırlanıyor; şimdilik yalnızca geliştirici deniyor.",
+ "surum": 247,
+ "ad": "Beta 1, sürüm 247",
+ "notlar": "Buluşma alanında yönetim hazırlanıyor: bildirme, susturma ve engelleme. Şimdilik yalnızca geliştirici deniyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "629ae0a3b5b8810b58f6c0a8430636be",
-   "boyut": 102525440
+   "md5": "64b5a1b9adbc2d86d2964d233427957d",
+   "boyut": 102556160
   },
   {
    "dosya": "telsiz.dat",
