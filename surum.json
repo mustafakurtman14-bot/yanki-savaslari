@@ -1,13 +1,13 @@
 {
- "surum": 252,
- "ad": "Beta 1, sürüm 252",
- "notlar": "Deneme sürümü: buluşma alanında biri oda açınca herkes duyar, oda dolmadan ikinci oda açılmaz, oyuncular maçtan önce küçük bir bekleme salonunda bir dakika toplanır.",
+ "surum": 253,
+ "ad": "Beta 1, sürüm 253",
+ "notlar": "Deneme sürümü: Arena Gecesi'nde geç gelen süren maça girer ve bir botun yerini alır; gerçek oyuncunun yerine geçmez.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "70ce7e010d3fff4a4aa9e47f98904f01",
-   "boyut": 102645248
+   "md5": "7a24aac5a5ba1c9068b87bcd40c3b89f",
+   "boyut": 102663168
   },
   {
    "dosya": "telsiz.dat",
