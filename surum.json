@@ -1,13 +1,13 @@
 {
- "surum": 253,
- "ad": "Beta 1, sürüm 253",
- "notlar": "Deneme sürümü: Arena Gecesi'nde geç gelen süren maça girer ve bir botun yerini alır; gerçek oyuncunun yerine geçmez.",
+ "surum": 254,
+ "ad": "Beta 1, sürüm 254",
+ "notlar": "Deneme sürümü: çevrimiçinde mikrofon artık F6 yerine V tuşunda.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "7a24aac5a5ba1c9068b87bcd40c3b89f",
-   "boyut": 102663168
+   "md5": "00e6165d6800f3cb00b4622ae8529245",
+   "boyut": 102666752
   },
   {
    "dosya": "telsiz.dat",
