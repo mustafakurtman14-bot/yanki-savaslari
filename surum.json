@@ -1,13 +1,13 @@
 {
- "surum": 244,
- "ad": "Beta 1, sürüm 244",
- "notlar": "Yankı Arenası'nda çevrimiçi oyunlara artık buluşma alanından girilir: Çevrimiçi satırıyla alana in, oradakilerle konuş, F7 ile oyunların listesini aç. Maç bitince alana dönersin.",
+ "surum": 245,
+ "ad": "Beta 1, sürüm 245",
+ "notlar": "Buluşma alanında yeni satırlar: oyuncular, susturma, bildirme, birlikte oyuna gitme ve Google ile giriş. Bunlar geliştirme aşamasında, henüz iş yapmaz.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "b8479d1df0b3452e3098f3b159408b40",
-   "boyut": 102490624
+   "md5": "3aba1087d8ed26bee3bd408677ac7404",
+   "boyut": 102510592
   },
   {
    "dosya": "telsiz.dat",
