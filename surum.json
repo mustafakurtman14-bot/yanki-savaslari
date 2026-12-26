@@ -1,13 +1,13 @@
 {
- "surum": 242,
- "ad": "Beta 1, sürüm 242",
- "notlar": "Bombayı çözmek ve Hücum'da bomba kurup çözmek de artık basılı tutarak. Telefonda bombanın ya da hedefin yanında sağ tarafta parmağını yukarı kaydır ve iş bitene kadar kaldırma; erken kaldırırsan yarıda kalır. Botlarla, çevrimiçinde ve eğitimde aynı.",
+ "surum": 243,
+ "ad": "Beta 1, sürüm 243",
+ "notlar": "Bomba Görevi'nde düşman radarı artık yerleri baştan ele vermiyor: duvar arkasındaki düşman yalnızca 15 metreden yakındayken duyulur, tur başındaki geri sayımda radar susar. Gördüğün düşmanda eskisi gibi. Botlarla ve çevrimiçinde aynı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "9266d704228d770ced30aa7eef917ba1",
-   "boyut": 102429184
+   "md5": "e2b25e3e06e41da28f49b96592f30e21",
+   "boyut": 102433792
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s242/YankiSavaslari.apk",
-  "md5": "43ca13f4662938a00e9526b43d6c18ba",
-  "boyut": 148465557
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s243/YankiSavaslari.apk",
+  "md5": "65512852b7b23867ca0b740f4ecbd84c",
+  "boyut": 148469653
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
