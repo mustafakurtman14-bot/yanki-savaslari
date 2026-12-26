@@ -1,13 +1,13 @@
 {
- "surum": 245,
- "ad": "Beta 1, sürüm 245",
- "notlar": "Buluşma alanında yeni satırlar: oyuncular, susturma, bildirme, birlikte oyuna gitme ve Google ile giriş. Bunlar geliştirme aşamasında, henüz iş yapmaz.",
+ "surum": 246,
+ "ad": "Beta 1, sürüm 246",
+ "notlar": "Buluşma alanında Google ile giriş hazırlanıyor; şimdilik yalnızca geliştirici deniyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "3aba1087d8ed26bee3bd408677ac7404",
-   "boyut": 102510592
+   "md5": "629ae0a3b5b8810b58f6c0a8430636be",
+   "boyut": 102525440
   },
   {
    "dosya": "telsiz.dat",
