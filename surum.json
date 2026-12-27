@@ -1,13 +1,13 @@
 {
- "surum": 258,
- "ad": "Beta 1, sürüm 258",
- "notlar": "Çok yenilik var: silahın yanında bıçak da sırada, buluşma alanında oda açılınca herkes duyar, maçtan önce bekleme salonunda toplanıp konuşursunuz, Arena Gecesi'nde geç gelen süren maça girer, çevrimiçinde yazılı sohbet mesajları okunur, ayak sesleri yenilendi. Telefonda takımına hazır mesajları hızlı menüden gönderirsin; kendi mesajını yazmak şimdilik bilgisayarda.",
+ "surum": 259,
+ "ad": "Beta 1, sürüm 259",
+ "notlar": "Telefonda mikrofon artık tek hareketle: çevrimiçinde üç parmağınla sağa kaydır, açılır; bir daha kaydır, kapanır. Bıçağın sesleri de yeni: kınından çıkarma ve sallama gerçek kayıtlar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "a8cc45044e9cb91c9f3a27be9dab0e3a",
-   "boyut": 103437824
+   "md5": "d2ee917d2fe88bc8ed1900b2bdb26f73",
+   "boyut": 103683072
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s258/YankiSavaslari.apk",
-  "md5": "69f2156f1bb3cd4ec91819393e8b5ac9",
-  "boyut": 148999085
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s259/YankiSavaslari.apk",
+  "md5": "d2f7c94202def859bf0c6f3333364f39",
+  "boyut": 149113851
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
