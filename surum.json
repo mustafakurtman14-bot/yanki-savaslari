@@ -1,13 +1,13 @@
 {
- "surum": 254,
- "ad": "Beta 1, sürüm 254",
- "notlar": "Deneme sürümü: çevrimiçinde mikrofon artık F6 yerine V tuşunda.",
+ "surum": 255,
+ "ad": "Beta 1, sürüm 255",
+ "notlar": "Deneme sürümü: çevrimiçinde yazılı sohbet. F2 genel, F3 takım, F4 oda, F5 gelen mesajlar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "00e6165d6800f3cb00b4622ae8529245",
-   "boyut": 102666752
+   "md5": "49f4be452c2aa9227b07246a4dca7e81",
+   "boyut": 102724096
   },
   {
    "dosya": "telsiz.dat",
