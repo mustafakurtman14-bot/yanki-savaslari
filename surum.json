@@ -1,13 +1,13 @@
 {
- "surum": 250,
- "ad": "Beta 1, sürüm 250",
- "notlar": "Yankı Arenası'nda çevrimiçi oyunlara artık buluşma alanından girilir: herkesle konuşur, listeden oyununu seçersin. Çevrimiçi oynamak için bir kez Google ile giriş yaparsın; hikâye ve botlarla oyun girişsiz de oynanır. Seni rahatsız eden oyuncuyu yönetime bildirebilirsin.",
+ "surum": 258,
+ "ad": "Beta 1, sürüm 258",
+ "notlar": "Çok yenilik var: silahın yanında bıçak da sırada, buluşma alanında oda açılınca herkes duyar, maçtan önce bekleme salonunda toplanıp konuşursunuz, Arena Gecesi'nde geç gelen süren maça girer, çevrimiçinde yazılı sohbet mesajları okunur, ayak sesleri yenilendi. Telefonda takımına hazır mesajları hızlı menüden gönderirsin; kendi mesajını yazmak şimdilik bilgisayarda.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "75b0fe423d6dce5bae1038358c59c0f2",
-   "boyut": 102579200
+   "md5": "a8cc45044e9cb91c9f3a27be9dab0e3a",
+   "boyut": 103437824
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s250/YankiSavaslari.apk",
-  "md5": "fcb43ebc9ac1a44d7e3ef880912fbc97",
-  "boyut": 148653973
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s258/YankiSavaslari.apk",
+  "md5": "69f2156f1bb3cd4ec91819393e8b5ac9",
+  "boyut": 148999085
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
