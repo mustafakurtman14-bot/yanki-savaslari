@@ -1,13 +1,13 @@
 {
- "surum": 259,
- "ad": "Beta 1, sürüm 259",
- "notlar": "Telefonda mikrofon artık tek hareketle: çevrimiçinde üç parmağınla sağa kaydır, açılır; bir daha kaydır, kapanır. Bıçağın sesleri de yeni: kınından çıkarma ve sallama gerçek kayıtlar.",
+ "surum": 260,
+ "ad": "Beta 1, sürüm 260",
+ "notlar": "Deneme sürümü: sesli konuşmada interneti dalgalanan arkadaşının sesi çok daha az kesilir, kısık mikrofon kendiliğinden yükselir.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "d2ee917d2fe88bc8ed1900b2bdb26f73",
-   "boyut": 103683072
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "42c0b58a915cf94175e0c7681760d86f",
+   "boyut": 103691264
   },
   {
    "dosya": "telsiz.dat",
