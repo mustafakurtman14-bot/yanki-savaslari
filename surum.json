@@ -1,13 +1,13 @@
 {
- "surum": 260,
- "ad": "Beta 1, sürüm 260",
- "notlar": "Çevrimiçinde konuşurken interneti dalgalanan arkadaşının sesi artık çok daha az kesilir, mikrofonu kısık olanın sesi kendiliğinden yükselir. En iyi sonuç için arkadaşların da güncellesin.",
+ "surum": 261,
+ "ad": "Beta 1, sürüm 261",
+ "notlar": "Her silahın artık kendi kurma sesi var, hepsi gerçek kayıt: silaha geçince hangisini aldığını sesinden anlarsın. Ağır makineli tüfek ve roketatar eski sesinde.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "73441bd09a74f543c43e8ce65e20b8b4",
-   "boyut": 103691776
+   "md5": "93b40cc3094381e8133bae372f13d143",
+   "boyut": 103860224
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s260/YankiSavaslari.apk",
-  "md5": "8b9622d97502de13c9f2dfdcdf1b55ef",
-  "boyut": 149126139
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s261/YankiSavaslari.apk",
+  "md5": "87ffce8cfd84e366a5b1c0c35403fc03",
+  "boyut": 149278428
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
