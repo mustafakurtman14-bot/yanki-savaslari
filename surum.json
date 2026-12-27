@@ -1,13 +1,13 @@
 {
- "surum": 256,
- "ad": "Beta 1, sürüm 256",
- "notlar": "Deneme sürümü: beton zeminde yeni ayak sesi, koşma da aynı sesin hızlandırılmışı.",
+ "surum": 257,
+ "ad": "Beta 1, sürüm 257",
+ "notlar": "Deneme sürümü: seçtiğin yeni ayak sesleri; beton, ahşap, çakıl, su ve kar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "2bbd3f90a24b3c6cb617ad0ed3c4d146",
-   "boyut": 102738432
+   "md5": "1d5bd1b1eda469fc5e00579ab6d87a26",
+   "boyut": 103434240
   },
   {
    "dosya": "telsiz.dat",
