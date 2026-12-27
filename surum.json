@@ -1,13 +1,13 @@
 {
- "surum": 263,
- "ad": "Beta 1, sürüm 263",
- "notlar": "Mermin rakibin vücuduna değince artık et sesiyle birlikte ince bir metal çınlaması duyarsın. Çınlama varsa mermi değdi, yoksa değmedi: ıskada, duvarda, siperde ve kalkanda hiç çalmaz. Bütün modlarda ve çevrimiçinde aynı.",
+ "surum": 264,
+ "ad": "Beta 1, sürüm 264",
+ "notlar": "Bomba Görevi'nde takımlar artık teröristler ve anti teröristler. Biri bombayı kurmaya ya da imha etmeye başlayınca ve bitirince herkes adıyla duyar. Gerçek insan sesiyle telsiz sözleri geldi; takım arkadaşlarının kısa sözlerini yalnızca senin takımın duyar. Hepsini Sesler bölümünde dinleyebilirsin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "1dd75264f9e7b28f7114d02196e72e87",
-   "boyut": 103472640
+   "md5": "deae99f81456a0262bfcc1ea718a1b7d",
+   "boyut": 104019968
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s263/YankiSavaslari.apk",
-  "md5": "0d1f29f1afeb704c167c108b197a68aa",
-  "boyut": 149532966
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s264/YankiSavaslari.apk",
+  "md5": "c84850f4913e064ecc80a8e2b162d171",
+  "boyut": 149977925
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
