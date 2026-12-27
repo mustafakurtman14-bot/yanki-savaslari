@@ -1,13 +1,13 @@
 {
- "surum": 262,
- "ad": "Beta 1, sürüm 262",
- "notlar": "Şarjör değiştirirken artık her silahın kendi sesi var, hepsi gerçek seslerden: toplu tabancada altı mermi girer ve top döner, pompalıda fişekler sürülür. Şarjör süreleri değişmedi, ağır makineli tüfek eski sesinde.",
+ "surum": 263,
+ "ad": "Beta 1, sürüm 263",
+ "notlar": "Mermin rakibin vücuduna değince artık et sesiyle birlikte ince bir metal çınlaması duyarsın. Çınlama varsa mermi değdi, yoksa değmedi: ıskada, duvarda, siperde ve kalkanda hiç çalmaz. Bütün modlarda ve çevrimiçinde aynı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "516bc71aae2bb25b2c5e501f42687b16",
-   "boyut": 103468032
+   "md5": "1dd75264f9e7b28f7114d02196e72e87",
+   "boyut": 103472640
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s262/YankiSavaslari.apk",
-  "md5": "f48c843136d34582ff2a963306eb8aeb",
-  "boyut": 149528870
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s263/YankiSavaslari.apk",
+  "md5": "0d1f29f1afeb704c167c108b197a68aa",
+  "boyut": 149532966
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
