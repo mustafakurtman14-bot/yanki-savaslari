@@ -1,13 +1,13 @@
 {
- "surum": 261,
- "ad": "Beta 1, sürüm 261",
- "notlar": "Her silahın artık kendi kurma sesi var, hepsi gerçek kayıt: silaha geçince hangisini aldığını sesinden anlarsın. Ağır makineli tüfek ve roketatar eski sesinde.",
+ "surum": 262,
+ "ad": "Beta 1, sürüm 262",
+ "notlar": "Şarjör değiştirirken artık her silahın kendi sesi var, hepsi gerçek seslerden: toplu tabancada altı mermi girer ve top döner, pompalıda fişekler sürülür. Şarjör süreleri değişmedi, ağır makineli tüfek eski sesinde.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "93b40cc3094381e8133bae372f13d143",
-   "boyut": 103860224
+   "md5": "516bc71aae2bb25b2c5e501f42687b16",
+   "boyut": 103468032
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s261/YankiSavaslari.apk",
-  "md5": "87ffce8cfd84e366a5b1c0c35403fc03",
-  "boyut": 149278428
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s262/YankiSavaslari.apk",
+  "md5": "f48c843136d34582ff2a963306eb8aeb",
+  "boyut": 149528870
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
