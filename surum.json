@@ -1,13 +1,13 @@
 {
- "surum": 255,
- "ad": "Beta 1, sürüm 255",
- "notlar": "Deneme sürümü: çevrimiçinde yazılı sohbet. F2 genel, F3 takım, F4 oda, F5 gelen mesajlar.",
+ "surum": 256,
+ "ad": "Beta 1, sürüm 256",
+ "notlar": "Deneme sürümü: beton zeminde yeni ayak sesi, koşma da aynı sesin hızlandırılmışı.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "49f4be452c2aa9227b07246a4dca7e81",
-   "boyut": 102724096
+   "md5": "2bbd3f90a24b3c6cb617ad0ed3c4d146",
+   "boyut": 102738432
   },
   {
    "dosya": "telsiz.dat",
