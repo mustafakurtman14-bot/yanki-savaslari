@@ -1,13 +1,13 @@
 {
  "surum": 260,
  "ad": "Beta 1, sürüm 260",
- "notlar": "Deneme sürümü: sesli konuşmada interneti dalgalanan arkadaşının sesi çok daha az kesilir, kısık mikrofon kendiliğinden yükselir.",
+ "notlar": "Çevrimiçinde konuşurken interneti dalgalanan arkadaşının sesi artık çok daha az kesilir, mikrofonu kısık olanın sesi kendiliğinden yükselir. En iyi sonuç için arkadaşların da güncellesin.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "42c0b58a915cf94175e0c7681760d86f",
-   "boyut": 103691264
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
+   "md5": "73441bd09a74f543c43e8ce65e20b8b4",
+   "boyut": 103691776
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s259/YankiSavaslari.apk",
-  "md5": "d2f7c94202def859bf0c6f3333364f39",
-  "boyut": 149113851
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s260/YankiSavaslari.apk",
+  "md5": "8b9622d97502de13c9f2dfdcdf1b55ef",
+  "boyut": 149126139
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
