@@ -1,13 +1,13 @@
 {
- "surum": 264,
- "ad": "Beta 1, sürüm 264",
- "notlar": "Bomba Görevi'nde takımlar artık teröristler ve anti teröristler. Biri bombayı kurmaya ya da imha etmeye başlayınca ve bitirince herkes adıyla duyar. Gerçek insan sesiyle telsiz sözleri geldi; takım arkadaşlarının kısa sözlerini yalnızca senin takımın duyar. Hepsini Sesler bölümünde dinleyebilirsin.",
+ "surum": 265,
+ "ad": "Beta 1, sürüm 265",
+ "notlar": "Çevrimiçi Yankı Arenası maçları bitince artık herkes her zaman buluşma alanına döner. Önceden maç biter bitmez onaylayan ya da maçı yöneten oyuncu çıkınca maçta kalan, aynı oyunun bekleme salonuna düşüyordu. Yeniden oynamak için oyunu alandaki listeden seç.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "deae99f81456a0262bfcc1ea718a1b7d",
-   "boyut": 104019968
+   "md5": "fc2fe8c32d874098547ab6e7b13851de",
+   "boyut": 104023552
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s264/YankiSavaslari.apk",
-  "md5": "c84850f4913e064ecc80a8e2b162d171",
-  "boyut": 149977925
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s265/YankiSavaslari.apk",
+  "md5": "92d8c3b0d0e27d32d52dffb6990c83f4",
+  "boyut": 149982021
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
