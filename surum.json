@@ -1,13 +1,13 @@
 {
- "surum": 265,
- "ad": "Beta 1, sürüm 265",
- "notlar": "Çevrimiçi Yankı Arenası maçları bitince artık herkes her zaman buluşma alanına döner. Önceden maç biter bitmez onaylayan ya da maçı yöneten oyuncu çıkınca maçta kalan, aynı oyunun bekleme salonuna düşüyordu. Yeniden oynamak için oyunu alandaki listeden seç.",
+ "surum": 266,
+ "ad": "Beta 1, sürüm 266",
+ "notlar": "Bomba Görevi'nde süreler uzadı: bombayı kurmak için 110 saniye var, kurulan bomba 45 saniye sonra patlar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
-   "md5": "fc2fe8c32d874098547ab6e7b13851de",
-   "boyut": 104023552
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
+   "md5": "0dfa112445d1b758abd749969c6da56b",
+   "boyut": 104041472
   },
   {
    "dosya": "telsiz.dat",
