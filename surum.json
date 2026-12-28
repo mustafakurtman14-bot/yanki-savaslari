@@ -1,7 +1,7 @@
 {
- "surum": 265,
- "ad": "Beta 1, sürüm 265",
- "notlar": "Çevrimiçi Yankı Arenası maçları bitince artık herkes her zaman buluşma alanına döner. Önceden maç biter bitmez onaylayan ya da maçı yöneten oyuncu çıkınca maçta kalan, aynı oyunun bekleme salonuna düşüyordu. Yeniden oynamak için oyunu alandaki listeden seç.",
+ "surum": 268,
+ "ad": "Beta 1, sürüm 268",
+ "notlar": "Yalnızca Android telefonlar için: güncelleme inerken bağlantı kesilirse artık baştan başlamıyor, kaldığı yerden sürüyor. İnternet kesilince açılan hata kaydı ekranı da artık çıkmıyor; bu ekran oyunu arka plana atıp güncellemeyi yeniden kesebiliyordu. Önceki sürümde: çevrimiçi Yankı Arenası maçları bitince herkes buluşma alanına döner.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s265/YankiSavaslari.apk",
-  "md5": "92d8c3b0d0e27d32d52dffb6990c83f4",
-  "boyut": 149982021
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s268/YankiSavaslari.apk",
+  "md5": "639c451d581dea32e05d4f776617833f",
+  "boyut": 149990213
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
