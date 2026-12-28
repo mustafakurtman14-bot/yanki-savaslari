@@ -1,13 +1,13 @@
 {
- "surum": 266,
- "ad": "Beta 1, sürüm 266",
- "notlar": "Bomba Görevi'nde süreler uzadı: bombayı kurmak için 110 saniye var, kurulan bomba 45 saniye sonra patlar.",
+ "surum": 267,
+ "ad": "Beta 1, sürüm 267",
+ "notlar": "Bomba Görevi'nde botlar hedefleri daha iyi savunuyor: gördükleri teröristleri takıma bildiriyor, birbirlerinin yardımına koşuyor ve bombayı imhaya birlikte geliyorlar.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
    "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "0dfa112445d1b758abd749969c6da56b",
-   "boyut": 104041472
+   "md5": "562b9fc098a523025cd5ac9f78103344",
+   "boyut": 104054272
   },
   {
    "dosya": "telsiz.dat",
