@@ -1,13 +1,13 @@
 {
- "surum": 267,
- "ad": "Beta 1, sürüm 267",
- "notlar": "Bomba Görevi'nde botlar hedefleri daha iyi savunuyor: gördükleri teröristleri takıma bildiriyor, birbirlerinin yardımına koşuyor ve bombayı imhaya birlikte geliyorlar.",
+ "surum": 269,
+ "ad": "Beta 1, sürüm 269",
+ "notlar": "Yankı Arenası'nda çevrimiçi Bomba Görevi'ni artık sunucu yönetiyor: odayı açan çıksa ya da interneti kesilse de maç sürer, herkes rakibi aynı anda duyar, koşan rakibin sesi takılmadan ilerler. Bütün Bomba Görevi maçlarında bombayı kurmak için 110 saniye var, bomba 45 saniye sonra patlar; botlar hedefleri birlikte savunuyor.",
  "pc": [
   {
    "dosya": "YankiSavaslari.exe",
-   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/gelistirici/YankiSavaslari.exe",
-   "md5": "562b9fc098a523025cd5ac9f78103344",
-   "boyut": 104054272
+   "url": "https://raw.githubusercontent.com/mustafakurtman14-bot/yanki-savaslari/main/YankiSavaslari.exe",
+   "md5": "2542288a6654a150b9000bd4f3b82a0d",
+   "boyut": 104140288
   },
   {
    "dosya": "telsiz.dat",
@@ -126,9 +126,9 @@
  ],
  "android": {
   "dosya": "YankiSavaslari.apk",
-  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s265/YankiSavaslari.apk",
-  "md5": "92d8c3b0d0e27d32d52dffb6990c83f4",
-  "boyut": 149982021
+  "url": "https://github.com/mustafakurtman14-bot/yanki-savaslari/releases/download/s269/YankiSavaslari.apk",
+  "md5": "f2b607f5342ddd29943f18c15c621f9b",
+  "boyut": 150051653
  },
  "sunucu": "https://135-126-86-131.sslip.io"
 }
